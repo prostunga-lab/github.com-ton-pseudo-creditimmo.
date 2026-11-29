@@ -1,0 +1,90 @@
+{
+  "slug": "immo-belge-6-chiffres-semaine-2026-11-29",
+  "format": "long",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+3%",
+  "source": "Sources : SWCS, Vlaams Woningfonds, fonds.brussels, Certinergie, La Libre/Peasy, HLN/Mijnenergie.be (novembre 2026)",
+  "scenes": [
+    {
+      "text": "75.000 € à 0 % pour rénover, un prêt qui peut aller jusqu'à 120 % du prix, et des crédits sur 30 ans qui explosent chez les jeunes… Voici les 6 chiffres de l'immo belge à retenir cette semaine. Et le numéro 1 cache un piège.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "IMMO BELGE · LA SEMAINE",
+      "big": "6 chiffres",
+      "sub": "pour acheter, emprunter ou rénover malin"
+    },
+    {"text": "On commence par le numéro 6.", "bg": "img/gent.jpg", "chapter": "N°6", "title": "Chauffage : 1 degré de moins"},
+    {
+      "text": "Baisser ton thermostat d'un seul degré, c'est environ 7 % d'énergie en moins. Pour une maison qui consomme 15.000 kilowattheures de gaz par an, ça représente environ 135 € d'économie. Mais attention : l'OMS conseille au moins 18 °C dans les pièces de vie.",
+      "bg": "img/gent.jpg",
+      "kicker": "CHAUFFAGE · -1 °C",
+      "items": [
+        {"label": "Consommation", "value": "-7 %", "pct": 50},
+        {"label": "Économie (15.000 kWh)", "value": "135 €/an", "pct": 100}
+      ]
+    },
+    {"text": "Numéro 5.", "bg": "img/wallonie.jpg", "chapter": "N°5", "title": "PEB : une maison, trois lettres"},
+    {
+      "text": "Un logement qui consomme 350 kWh/m² par an est classé E en Wallonie, G à Bruxelles et D en Flandre. Le baromètre de Certinergie, basé sur près de 1,9 million de certificats, montre aussi qu'en Wallonie 30 % des logements certifiés sont classés F ou G. Le bon réflexe : compare la consommation, pas seulement la lettre.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "350 kWh/m² PAR AN",
+      "items": [
+        {"label": "Wallonie", "value": "E", "pct": 70},
+        {"label": "Bruxelles", "value": "G", "pct": 100},
+        {"label": "Flandre", "value": "D", "pct": 55}
+      ]
+    },
+    {"text": "Numéro 4.", "bg": "img/antwerpen.jpg", "chapter": "N°4", "title": "Flandre : le prêt public frais compris"},
+    {
+      "text": "En Flandre, la Vlaamse woonlening du Vlaams Woningfonds peut financer ton achat, droits d'enregistrement et frais de notaire compris. Les plafonds de revenus 2026 : 48.137 € pour une personne seule, 72.197 € pour les autres ménages, plus 4.807 € par personne à charge. Le bien ne peut pas dépasser 289.800 €, ou 347.700 € dans les communes les plus chères.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "VLAAMSE WOONLENING 2026",
+      "items": [
+        {"label": "Revenus · personne seule", "value": "48.137 €", "pct": 67},
+        {"label": "Revenus · autres ménages", "value": "72.197 €", "pct": 100},
+        {"label": "Valeur max. du bien", "value": "289.800 €", "pct": 83}
+      ]
+    },
+    {"text": "Numéro 3.", "bg": "img/bxl_panorama.jpg", "chapter": "N°3", "title": "Bruxelles : jusqu'à 120 % de la valeur"},
+    {
+      "text": "À Bruxelles, le crédit du Fonds du Logement peut, dans certains cas, financer jusqu'à 120 % de la valeur du bien, frais d'acte ou travaux compris, sur 30 ans maximum. Le taux fixe va de 3,75 % à 5 %. Revenus maximum : 73.884 € pour une personne seule, 94.034 € pour un couple, plus 5.000 € par personne à charge.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "FONDS DU LOGEMENT BRUXELLOIS",
+      "big": "120 %",
+      "sub": "de la valeur du bien, dans certains cas"
+    },
+    {"text": "Numéro 2.", "bg": "img/ixelles_artnouveau.jpg", "chapter": "N°2", "title": "Le crédit sur 30 ans s'envole"},
+    {
+      "text": "Selon Peasy, la part des crédits d'au moins 30 ans chez les 25-45 ans est passée de 3,7 % en 2024 à 13 % en 2026. Exemple : pour 250.000 € à 3,5 %, la mensualité baisse d'environ 1.252 € à 1.123 €. Mais tu paies près de 29.000 € d'intérêts en plus.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "CRÉDITS DE 30 ANS OU PLUS",
+      "items": [
+        {"label": "2024", "value": "3,7 %", "pct": 28},
+        {"label": "2026", "value": "13 %", "pct": 100}
+      ]
+    },
+    {"text": "Et le numéro 1… c'est 75.000 € à 0 %, avec un piège.", "bg": "img/wallonie.jpg", "chapter": "N°1", "title": "Wallonie : Rénopack et Rénoprêt"},
+    {
+      "text": "En Wallonie, depuis le 1er octobre, le Rénopack prête jusqu'à 75.000 € à 0 % pour une maison, 60.000 € pour un appartement. Et une partie n'est pas remboursée : 45 %, 35 % ou 10 % selon tes revenus, jusqu'à 67.100 €. Au-delà, c'est le Rénoprêt, à taux préférentiel.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "RÉNOPACK · PART NON REMBOURSÉE",
+      "items": [
+        {"label": "Revenus jusqu'à 28.900 €", "value": "45 %", "pct": 100},
+        {"label": "Jusqu'à 41.100 €", "value": "35 %", "pct": 78},
+        {"label": "Jusqu'à 67.100 €", "value": "10 %", "pct": 22}
+      ]
+    },
+    {
+      "text": "Le piège : aucun travail ni acompte avant la signature du crédit, et il faut un audit logement de moins d'un an. Ton logement doit aussi gagner en PEB : de F ou G vers au moins D, ou de E vers au moins C. Selon la SWCS, le dispositif devrait être pleinement opérationnel début 2027.",
+      "bg": "img/gent.jpg",
+      "kicker": "LE PIÈGE",
+      "big": "0 acompte",
+      "sub": "avant la signature du crédit"
+    },
+    {
+      "text": "Lequel de ces 6 chiffres te concerne le plus ? Dis-le en commentaire, partage la vidéo avec quelqu'un qui achète ou rénove, et abonne-toi pour suivre l'actu immo belge chaque jour.",
+      "bg": "img/bxl_panorama.jpg",
+      "cta": "Quel chiffre te concerne ?"
+    }
+  ],
+  "credits": "Photos : Julian Lupyan (CC0) ; TheGoodEndedHappily (CC BY 4.0) ; Stratoswift (CC BY 4.0) ; Fred Romero (CC BY 2.0) ; Celuici (CC BY-SA 4.0) ; Jean-Pol Grandmont (CC BY 2.5) – Wikimedia Commons"
+}
