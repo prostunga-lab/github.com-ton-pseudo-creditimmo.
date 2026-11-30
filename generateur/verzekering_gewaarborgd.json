@@ -1,0 +1,55 @@
+{
+  "slug": "flandre-assurance-gratuite-pret-hypothecaire-500-euros-par-mois",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : vlaanderen.be / Vlaams Woningfonds – Verzekering gewaarborgd wonen (consulté le 30/11/2026)",
+  "scenes": [
+    {
+      "text": "Tu perds ton emploi ? En Flandre, une assurance gratuite peut payer jusqu'à 500 € par mois de ton crédit hypothécaire !",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "FLANDRE · ASSURANCE GRATUITE",
+      "big": "500 €/mois",
+      "sub": "pour rembourser ton crédit"
+    },
+    {
+      "text": "C'est la verzekering gewaarborgd wonen. La prime est payée par le gouvernement flamand : toi, tu ne paies rien. Et tu es couvert pendant 10 ans.",
+      "bg": "img/gent.jpg",
+      "kicker": "VERZEKERING GEWAARBORGD WONEN",
+      "big": "0 €",
+      "sub": "de prime, couvert pendant 10 ans"
+    },
+    {
+      "text": "En cas de chômage involontaire ou d'incapacité de travail, après 3 mois d'attente, elle paie 70 % de ta mensualité la première année, 56 % la deuxième et 42 % la troisième.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "PART DE TA MENSUALITÉ",
+      "items": [
+        {"label": "1re année", "value": "70 %", "pct": 100},
+        {"label": "2e année", "value": "56 %", "pct": 80},
+        {"label": "3e année", "value": "42 %", "pct": 60}
+      ]
+    },
+    {
+      "text": "Conditions : un crédit d'au moins 50.000 € pour acheter ou construire, ou 25.000 € pour rénover. Un bien estimé à 401.290 € maximum, et 12 mois de travail sans interruption.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "LES CONDITIONS",
+      "items": [
+        {"label": "Crédit achat ou construction", "value": "≥ 50.000 €", "pct": 100},
+        {"label": "Crédit rénovation", "value": "≥ 25.000 €", "pct": 50},
+        {"label": "Valeur max. du bien", "value": "401.290 €", "pct": 80}
+      ]
+    },
+    {
+      "text": "Le piège : il faut faire la demande au Vlaams Woningfonds dans l'année qui suit le premier versement de ton crédit. Après, c'est trop tard.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "LE PIÈGE",
+      "big": "1 an",
+      "sub": "pour faire la demande, pas plus"
+    },
+    {
+      "text": "Tu connaissais cette assurance ? Dis-le en commentaire, partage à quelqu'un qui achète en Flandre, et abonne-toi !",
+      "bg": "img/antwerpen.jpg",
+      "cta": "Tu connaissais ?"
+    }
+  ],
+  "credits": "Photos : Fred Romero (CC BY 2.0) ; TheGoodEndedHappily (CC BY 4.0) ; Celuici (CC BY-SA 4.0) ; Jean-Pol Grandmont (CC BY 2.5) ; Julian Lupyan (CC0) – Wikimedia Commons"
+}
