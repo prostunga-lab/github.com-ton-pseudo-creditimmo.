@@ -1,0 +1,55 @@
+{
+  "slug": "bruxelles-abattement-oublie-6-mois-pour-recuperer-25000-euros",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : be.brussels – Abattement sur les droits de vente et FAQ abattement réno (consultés le 01/12/2026)",
+  "scenes": [
+    {
+      "text": "Tu as acheté à Bruxelles sans demander l'abattement ? Tu as encore 6 mois pour récupérer jusqu'à 25.000 € !",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "BRUXELLES · DROITS D'ENREGISTREMENT",
+      "big": "25.000 €",
+      "sub": "à récupérer, dans les 6 mois"
+    },
+    {
+      "text": "À Bruxelles, les droits d'enregistrement sont de 12,5 %. Mais grâce à l'abattement, tu ne paies rien sur les premiers 200.000 €. C'est 25.000 € d'économie.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "L'ABATTEMENT",
+      "items": [
+        {"label": "Droits d'enregistrement", "value": "12,5 %", "pct": 50},
+        {"label": "Exonérés", "value": "200.000 €", "pct": 100},
+        {"label": "Économie", "value": "25.000 €", "pct": 60}
+      ]
+    },
+    {
+      "text": "Les conditions : un prix de 600.000 € maximum, ne posséder aucun autre logement au compromis, t'y domicilier dans les 3 ans et y rester 5 ans.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "LES CONDITIONS",
+      "items": [
+        {"label": "Prix maximum", "value": "600.000 €", "pct": 100},
+        {"label": "Domiciliation", "value": "dans les 3 ans", "pct": 60},
+        {"label": "Y rester", "value": "5 ans", "pct": 80}
+      ]
+    },
+    {
+      "text": "Tu l'as oublié dans ton acte ? Pas de panique : tu peux le demander a posteriori, dans les 6 mois après l'enregistrement de l'acte, auprès du SPF Finances.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "L'ASTUCE",
+      "big": "6 mois",
+      "sub": "pour le demander après l'acte"
+    },
+    {
+      "text": "Mais attention : si tu ne t'y domicilies pas comme prévu, tu devras rembourser les 25.000 €, avec une amende en plus.",
+      "bg": "img/gent.jpg",
+      "kicker": "LE PIÈGE",
+      "big": "+ amende",
+      "sub": "si tu ne t'y domicilies pas"
+    },
+    {
+      "text": "Tu connaissais ce délai de 6 mois ? Dis-le en commentaire, partage à quelqu'un qui vient d'acheter, et abonne-toi !",
+      "bg": "img/antwerpen.jpg",
+      "cta": "Tu connaissais ?"
+    }
+  ],
+  "credits": "Photos : Julian Lupyan (CC0) ; Celuici (CC BY-SA 4.0) ; Jean-Pol Grandmont (CC BY 2.5) ; TheGoodEndedHappily (CC BY 4.0) ; Fred Romero (CC BY 2.0) – Wikimedia Commons"
+}
