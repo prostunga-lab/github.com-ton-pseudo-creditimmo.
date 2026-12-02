@@ -1,0 +1,74 @@
+{
+  "slug": "tva-6-pourcent-renovation-3000-euros-economie-belgique",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : SPF Finances – Rénover, taux de TVA (consulté le 02/12/2026) – exemple de calcul : CréditImmo",
+  "scenes": [
+    {
+      "text": "Rénover avec 6 % de TVA au lieu de 21 % : sur 20.000 € de travaux, tu économises 3.000 € !",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "BELGIQUE · TVA RÉNOVATION",
+      "big": "6 % au lieu de 21 %",
+      "sub": "sur tes travaux de rénovation"
+    },
+    {
+      "text": "Exemple : 20.000 € de travaux. À 21 %, 4.200 € de TVA. À 6 %, seulement 1.200 €.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "EXEMPLE · 20.000 € DE TRAVAUX",
+      "items": [
+        {
+          "label": "TVA à 21 %",
+          "value": "4.200 €",
+          "pct": 100
+        },
+        {
+          "label": "TVA à 6 %",
+          "value": "1.200 €",
+          "pct": 29
+        },
+        {
+          "label": "Économie",
+          "value": "3.000 €",
+          "pct": 71
+        }
+      ]
+    },
+    {
+      "text": "Conditions : un logement de plus de 10 ans, qui reste ton habitation privée, et des travaux facturés par un entrepreneur.",
+      "bg": "img/gent.jpg",
+      "kicker": "LES CONDITIONS",
+      "items": [
+        {
+          "label": "Âge du logement",
+          "value": "+ de 10 ans",
+          "pct": 100
+        },
+        {
+          "label": "Usage privé",
+          "value": "+ de 50 %",
+          "pct": 60
+        }
+      ]
+    },
+    {
+      "text": "Les pièges : les matériaux achetés toi-même et l'architecte, c'est 21 %. Et une extension plus grande que l'ancienne partie compte comme du neuf.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "LES PIÈGES",
+      "big": "21 %",
+      "sub": "matériaux achetés toi-même, architecte"
+    },
+    {
+      "text": "Taux faux sur ta facture ? Signale-le par écrit à l'entrepreneur dans le mois.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "LE RÉFLEXE",
+      "big": "1 mois",
+      "sub": "pour contester le taux de TVA"
+    },
+    {
+      "text": "Tu le savais ? Dis-le en commentaire, et abonne-toi pour rénover malin !",
+      "bg": "img/bxl_panorama.jpg",
+      "cta": "Tu savais ?"
+    }
+  ],
+  "credits": "Photos : Jean-Pol Grandmont (CC BY 2.5) ; Celuici (CC BY-SA 4.0) ; TheGoodEndedHappily (CC BY 4.0) ; Fred Romero (CC BY 2.0) ; Julian Lupyan (CC0) – Wikimedia Commons"
+}
