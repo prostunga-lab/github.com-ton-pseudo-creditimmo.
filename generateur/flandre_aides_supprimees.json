@@ -1,0 +1,59 @@
+{
+  "slug": "flandre-3-aides-renovation-supprimees-attention",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : vlaanderen.be – Ingrijpende energetische renovatie et Mijn EPC-labelpremie (consultés le 03/12/2026)",
+  "scenes": [
+    {
+      "text": "Tu rénoves en Flandre ? Attention : trois aides encore souvent citées n'existent plus !",
+      "bg": "img/gent.jpg",
+      "kicker": "FLANDRE · RÉNOVATION",
+      "big": "3 aides",
+      "sub": "supprimées : ne compte plus dessus"
+    },
+    {
+      "text": "Un : la prime au label, jusqu'à 7.000 € pour passer de E ou F à A. Plus de nouvelle demande depuis le 1er juillet 2026.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "1 · MIJN EPC-LABELPREMIE",
+      "big": "7.000 €",
+      "sub": "terminé depuis le 1er juillet 2026"
+    },
+    {
+      "text": "Deux : les droits d'enregistrement à 1 % si tu t'engageais à rénover. Fini pour les compromis signés depuis 2025.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "2 · DROITS D'ENREGISTREMENT",
+      "items": [
+        {
+          "label": "Ancien taux avec rénovation",
+          "value": "1 %",
+          "pct": 33
+        },
+        {
+          "label": "Taux actuel",
+          "value": "2 %",
+          "pct": 66
+        }
+      ]
+    },
+    {
+      "text": "Trois : 5 ans sans précompte immobilier après une rénovation lourde. Supprimé pour les permis demandés depuis octobre 2025.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "3 · PRÉCOMPTE IMMOBILIER",
+      "big": "0 €",
+      "sub": "pendant 5 ans : c'est fini"
+    },
+    {
+      "text": "Ce qui reste : Mijn VerbouwPremie, et Mijn VerbouwLening jusqu'à 60.000 €, selon tes revenus.",
+      "bg": "img/gent.jpg",
+      "kicker": "CE QUI RESTE",
+      "big": "60.000 €",
+      "sub": "Mijn VerbouwLening, selon tes revenus"
+    },
+    {
+      "text": "Tu comptais sur une de ces aides ? Dis-le en commentaire, et abonne-toi !",
+      "bg": "img/antwerpen.jpg",
+      "cta": "Tu comptais dessus ?"
+    }
+  ],
+  "credits": "Photos : TheGoodEndedHappily (CC BY 4.0) ; Fred Romero (CC BY 2.0) ; Celuici (CC BY-SA 4.0) ; Jean-Pol Grandmont (CC BY 2.5) – Wikimedia Commons"
+}
