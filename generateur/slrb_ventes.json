@@ -1,0 +1,64 @@
+{
+  "slug": "bruxelles-500-logements-sociaux-ne-verront-jamais-le-jour-slrb",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Sources : RBDH via Belga/DH, 04/12/2026 ; BRUZZ, 03/12/2026",
+  "scenes": [
+    {
+      "text": "Bruxelles : près de 500 logements sociaux prévus ne verraient jamais le jour, alors que 60.000 ménages attendent !",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BRUXELLES · LOGEMENT SOCIAL",
+      "big": "500",
+      "sub": "logements sociaux abandonnés"
+    },
+    {
+      "text": "La SLRB met en vente un troisième bâtiment : le site Birmingham à Molenbeek, où 75 logements sociaux étaient prévus.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "TROISIÈME VENTE",
+      "big": "75",
+      "sub": "logements prévus à Molenbeek"
+    },
+    {
+      "text": "Avant lui, Ariane et Palais : 330 et 80 logements prévus. Près de 500 au total, selon une association pour le droit au logement.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "LOGEMENTS PRÉVUS",
+      "items": [
+        {
+          "label": "Ariane",
+          "value": "330",
+          "pct": 100
+        },
+        {
+          "label": "Palais",
+          "value": "80",
+          "pct": 24
+        },
+        {
+          "label": "Birmingham",
+          "value": "75",
+          "pct": 23
+        }
+      ]
+    },
+    {
+      "text": "Et 131 millions d'euros promis au logement social restent bloqués par le gouvernement bruxellois.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BUDGET BLOQUÉ",
+      "big": "131 M€",
+      "sub": "toujours pas débloqués"
+    },
+    {
+      "text": "Des associations ont saisi la justice. Le tribunal devrait trancher avant la fin de l'année.",
+      "bg": "img/gent.jpg",
+      "kicker": "EN JUSTICE",
+      "big": "Fin 2026",
+      "sub": "décision attendue du tribunal"
+    },
+    {
+      "text": "Vendre ou garder pour loger ? Dis-le en commentaire, et abonne-toi !",
+      "bg": "img/antwerpen.jpg",
+      "cta": "Vendre ou garder ?"
+    }
+  ],
+  "credits": "Photos : Celuici (CC BY-SA 4.0) ; Julian Lupyan (CC0) ; Jean-Pol Grandmont (CC BY 2.5) ; TheGoodEndedHappily (CC BY 4.0) ; Fred Romero (CC BY 2.0) – Wikimedia Commons"
+}
