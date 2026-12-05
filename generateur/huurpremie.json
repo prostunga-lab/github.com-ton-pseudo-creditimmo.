@@ -1,0 +1,51 @@
+{
+  "slug": "flandre-huurpremie-188-euros-par-mois-locataires",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : Wonen in Vlaanderen / vlaanderen.be – Vlaamse huurpremie, montants et conditions 2026 (consulté le 05/12/2026)",
+  "scenes": [
+    {
+      "text": "Tu loues en Flandre et tu attends un logement social depuis des années ? La Flandre peut te verser une prime chaque mois !",
+      "bg": "img/gent.jpg",
+      "kicker": "FLANDRE · VLAAMSE HUURPREMIE",
+      "big": "Chaque mois",
+      "sub": "une prime pour les locataires du privé"
+    },
+    {
+      "text": "C'est la Vlaamse huurpremie. En 2026, elle atteint jusqu'à 188,10 € par mois, et 206,91 € dans certaines communes.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "MONTANT MAXIMUM 2026",
+      "items": [
+        {"label": "Cas général", "value": "188,10 €/mois", "pct": 91},
+        {"label": "Communes plus chères", "value": "206,91 €/mois", "pct": 100}
+      ]
+    },
+    {
+      "text": "Et tu reçois environ 31 € de plus par personne à charge, jusqu'à la quatrième. Le montant exact dépend de tes revenus.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "PAR PERSONNE À CHARGE",
+      "big": "+ 31,35 €",
+      "sub": "jusqu'à la 4e personne à charge"
+    },
+    {
+      "text": "La condition clé : être inscrit sans interruption depuis au moins quatre ans sur la liste d'attente d'une woonmaatschappij.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "LA CONDITION CLÉ",
+      "big": "4 ans",
+      "sub": "d'attente ininterrompue pour un logement social"
+    },
+    {
+      "text": "Ton loyer de base ne doit pas dépasser 762,28 € pour un logement indépendant, plus 20 % par personne à charge.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "LOYER MAXIMUM 2026",
+      "big": "762,28 €",
+      "sub": "838,51 € dans certaines communes"
+    },
+    {
+      "text": "Tu connaissais cette prime ? Partage la vidéo à un locataire, et abonne-toi pour les autres aides !",
+      "bg": "img/antwerpen.jpg",
+      "cta": "Tu connaissais ?"
+    }
+  ],
+  "credits": "Photos : TheGoodEndedHappily (CC BY 4.0) ; Fred Romero (CC BY 2.0) ; Celuici (CC BY-SA 4.0) ; Jean-Pol Grandmont (CC BY 2.5) ; Julian Lupyan (CC0) – Wikimedia Commons"
+}
