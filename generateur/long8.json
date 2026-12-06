@@ -1,0 +1,81 @@
+{
+  "slug": "immo-belge-6-chiffres-semaine-2026-12-06",
+  "format": "long",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+3%",
+  "source": "Sources : be.brussels, SPF Finances, vlaanderen.be, Vlaams Woningfonds, Wonen in Vlaanderen, RBDH/Belga, BRUZZ (30/11 au 05/12/2026)",
+  "scenes": [
+    {
+      "text": "25.000 € à récupérer après ton achat, une assurance gratuite qui paie ton crédit si tu perds ton emploi, et trois aides flamandes qui ont disparu… Voici les 6 chiffres de l'immo belge à retenir cette semaine. Et le numéro 1 a une date limite.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "IMMO BELGE · LA SEMAINE",
+      "big": "6 chiffres",
+      "sub": "pour acheter, louer ou rénover malin"
+    },
+    {"text": "On commence par le numéro 6.", "bg": "img/bxl_panorama.jpg", "chapter": "N°6", "title": "Bruxelles : 500 logements sociaux en moins"},
+    {
+      "text": "À Bruxelles, la SLRB met en vente un troisième bâtiment : le site Birmingham à Molenbeek, où 75 logements sociaux étaient prévus. Avec les immeubles Ariane et Palais, ce sont près de 500 logements sociaux qui ne verraient jamais le jour, selon le Rassemblement bruxellois pour le droit à l'habitat. Plus de 60.000 ménages attendent pourtant un logement social. Des associations ont saisi la justice, et 131 millions d'euros promis à la SLRB restent bloqués.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "LOGEMENTS SOCIAUX PRÉVUS",
+      "items": [
+        {"label": "Ariane", "value": "330", "pct": 100},
+        {"label": "Palais", "value": "80", "pct": 24},
+        {"label": "Birmingham", "value": "75", "pct": 23}
+      ]
+    },
+    {"text": "Numéro 5.", "bg": "img/gent.jpg", "chapter": "N°5", "title": "Flandre : 3 aides qui n'existent plus"},
+    {
+      "text": "Tu rénoves en Flandre ? Trois aides encore souvent citées ont disparu. La prime au label, jusqu'à 7.000 € : plus de nouvelle demande depuis le 1er juillet 2026. Les droits d'enregistrement à 1 % avec engagement de rénovation : finis pour les compromis signés depuis 2025. Et l'exonération de précompte immobilier après une rénovation lourde : supprimée pour les permis demandés depuis octobre 2025. Ce qui reste : Mijn VerbouwPremie, et Mijn VerbouwLening jusqu'à 60.000 €.",
+      "bg": "img/gent.jpg",
+      "kicker": "AIDES SUPPRIMÉES",
+      "big": "3 aides",
+      "sub": "label, droits à 1 %, précompte"
+    },
+    {"text": "Numéro 4.", "bg": "img/antwerpen.jpg", "chapter": "N°4", "title": "Flandre : une prime pour les locataires"},
+    {
+      "text": "Tu loues dans le privé en Flandre et tu es sur la liste d'attente d'un logement social depuis au moins quatre ans, sans interruption ? La Vlaamse huurpremie peut te verser jusqu'à 188,10 € par mois, ou 206,91 € dans certaines communes, plus 31,35 € par personne à charge. Ton loyer de base ne doit pas dépasser 762,28 € pour un logement indépendant.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "VLAAMSE HUURPREMIE 2026",
+      "items": [
+        {"label": "Cas général", "value": "188,10 €/mois", "pct": 91},
+        {"label": "Communes plus chères", "value": "206,91 €/mois", "pct": 100},
+        {"label": "Par personne à charge", "value": "+ 31,35 €", "pct": 15}
+      ]
+    },
+    {"text": "Numéro 3.", "bg": "img/ixelles_artnouveau.jpg", "chapter": "N°3", "title": "Rénover avec 6 % de TVA"},
+    {
+      "text": "Pour rénover un logement de plus de 10 ans qui reste ton habitation privée, la TVA peut tomber à 6 % au lieu de 21 %. Sur 20.000 € de travaux, ça fait 1.200 € de TVA au lieu de 4.200 €, soit 3.000 € d'économie. Mais attention : les matériaux achetés toi-même et les honoraires de l'architecte restent à 21 %.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "TVA SUR 20.000 € DE TRAVAUX",
+      "items": [
+        {"label": "À 21 %", "value": "4.200 €", "pct": 100},
+        {"label": "À 6 %", "value": "1.200 €", "pct": 29}
+      ]
+    },
+    {"text": "Numéro 2.", "bg": "img/gent.jpg", "chapter": "N°2", "title": "L'assurance gratuite qui paie ton crédit"},
+    {
+      "text": "En Flandre, la verzekering gewaarborgd wonen est gratuite : c'est le gouvernement flamand qui paie la prime. Si tu perds involontairement ton emploi ou si tu tombes en incapacité de travail, elle paie jusqu'à 500 € par mois de ton crédit hypothécaire, après trois mois d'attente : 70 % de ta mensualité la première année, 56 % la deuxième et 42 % la troisième. Le piège : la demande doit être faite dans l'année qui suit le premier versement de ton crédit.",
+      "bg": "img/gent.jpg",
+      "kicker": "PART DE LA MENSUALITÉ PAYÉE",
+      "items": [
+        {"label": "1re année", "value": "70 %", "pct": 100},
+        {"label": "2e année", "value": "56 %", "pct": 80},
+        {"label": "3e année", "value": "42 %", "pct": 60}
+      ]
+    },
+    {"text": "Et le numéro 1… c'est 25.000 € que tu peux encore récupérer.", "bg": "img/bxl_grandplace.jpg", "chapter": "N°1", "title": "Bruxelles : l'abattement oublié"},
+    {
+      "text": "À Bruxelles, les droits d'enregistrement sont de 12,5 %, mais l'abattement t'exonère sur les premiers 200.000 €. C'est 25.000 € d'économie, pour un prix de 600.000 € maximum, si tu ne possèdes aucun autre logement. Et si tu l'as oublié dans ton acte, tu peux encore le demander au SPF Finances dans les 6 mois après l'enregistrement de l'acte.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "ABATTEMENT BRUXELLOIS",
+      "big": "25.000 €",
+      "sub": "à demander dans les 6 mois"
+    },
+    {
+      "text": "Lequel de ces 6 chiffres te concerne le plus ? Dis-le en commentaire, partage la vidéo avec quelqu'un qui achète, loue ou rénove, et abonne-toi pour suivre l'actu immo belge chaque jour.",
+      "bg": "img/bxl_panorama.jpg",
+      "cta": "Quel chiffre te concerne ?"
+    }
+  ],
+  "credits": "Photos : Julian Lupyan (CC0) ; Celuici (CC BY-SA 4.0) ; TheGoodEndedHappily (CC BY 4.0) ; Fred Romero (CC BY 2.0) ; Jean-Pol Grandmont (CC BY 2.5) – Wikimedia Commons"
+}
