@@ -1,0 +1,53 @@
+{
+  "slug": "flandre-aanpassingspremie-2500-euros-65-ans",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : Wonen in Vlaanderen / vlaanderen.be – Vlaamse aanpassingspremie, montant et conditions 2026 (consulté le 08/12/2026)",
+  "scenes": [
+    {
+      "text": "Tu as 65 ans ou plus et tu vis en Flandre ? La Flandre peut rembourser la moitié de tes travaux pour rester chez toi !",
+      "bg": "img/gent.jpg",
+      "kicker": "FLANDRE · AANPASSINGSPREMIE",
+      "big": "50 %",
+      "sub": "de tes factures remboursés"
+    },
+    {
+      "text": "C'est la Vlaamse aanpassingspremie : 50 % des factures, TVA comprise, avec un maximum de 1.250 € par catégorie de travaux.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "MONTANT DE LA PRIME",
+      "big": "1.250 €",
+      "sub": "maximum par catégorie"
+    },
+    {
+      "text": "Deux catégories : les installations techniques, comme un monte-escalier, et les travaux d'accessibilité, comme une douche de plain-pied. Jusqu'à 2.500 € au total.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "2 CATÉGORIES DE TRAVAUX",
+      "items": [
+        {"label": "Installations techniques", "value": "1.250 €", "pct": 100},
+        {"label": "Accessibilité et sécurité", "value": "1.250 €", "pct": 100}
+      ]
+    },
+    {
+      "text": "Revenus maximum en 2026 : 39.300 € pour une personne seule, 55.010 € pour un couple. Et les factures doivent atteindre au moins 1.200 €.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "REVENUS MAXIMUM 2026",
+      "items": [
+        {"label": "Personne seule", "value": "39.300 €", "pct": 71},
+        {"label": "Couple", "value": "55.010 €", "pct": 100}
+      ]
+    },
+    {
+      "text": "Bon à savoir : tes factures peuvent dater de deux ans. Et même un locataire avec un bail d'au moins trois ans peut la demander.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "BON À SAVOIR",
+      "big": "2 ans",
+      "sub": "d'ancienneté max. pour tes factures"
+    },
+    {
+      "text": "Tu connais un senior qui devrait la demander ? Partage-lui la vidéo, et abonne-toi pour les autres aides !",
+      "bg": "img/antwerpen.jpg",
+      "cta": "Partage à un senior"
+    }
+  ],
+  "credits": "Photos : TheGoodEndedHappily (CC BY 4.0) ; Fred Romero (CC BY 2.0) ; Celuici (CC BY-SA 4.0) ; Jean-Pol Grandmont (CC BY 2.5) ; Julian Lupyan (CC0) – Wikimedia Commons"
+}
