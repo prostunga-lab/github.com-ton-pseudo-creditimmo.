@@ -1,0 +1,51 @@
+{
+  "slug": "wallonie-copropriete-750000-euros-pret-0-pourcent",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : wallonie.be – « Rénovation énergétique : le nouveau régime de soutien entre en vigueur le 1er octobre » (mis à jour le 25/09/2026, consulté le 09/12/2026)",
+  "scenes": [
+    {
+      "text": "Tu vis en appartement en Wallonie ? Ta copropriété peut emprunter jusqu'à 750.000 € à 0 % pour rénover l'immeuble !",
+      "bg": "img/wallonie.jpg",
+      "kicker": "WALLONIE · COPROPRIÉTÉS",
+      "big": "750.000 €",
+      "sub": "à 0 % pour rénover l'immeuble"
+    },
+    {
+      "text": "Depuis le 1er octobre, l'association des copropriétaires peut demander un Rénoprêt à taux zéro pour les parties communes : jusqu'à 60.000 € par logement.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "PARTIES COMMUNES",
+      "big": "60.000 €",
+      "sub": "par logement, à 0 %"
+    },
+    {
+      "text": "Le plafond global dépend de la taille de l'immeuble : 600.000 € sous 20 lots, et 750.000 € à partir de 20 lots.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "PLAFOND PAR IMMEUBLE",
+      "items": [
+        {"label": "Moins de 20 lots", "value": "600.000 €", "pct": 80},
+        {"label": "20 lots ou plus", "value": "750.000 €", "pct": 100}
+      ]
+    },
+    {
+      "text": "Et pour l'intérieur de ton appartement, chaque logement peut aussi obtenir jusqu'à 60.000 €, si les revenus du ménage ne dépassent pas 122.800 €.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "PARTIES PRIVATIVES",
+      "big": "+ 60.000 €",
+      "sub": "par appartement (revenus max. 122.800 €)"
+    },
+    {
+      "text": "Attention : il faut d'abord un audit spécifique aux immeubles à appartements, et les travaux doivent suivre ses recommandations. Les aides visent les passoires énergétiques.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "LA CONDITION",
+      "big": "Audit",
+      "sub": "obligatoire avant les travaux"
+    },
+    {
+      "text": "Ton immeuble a besoin de travaux ? Partage cette vidéo à ton syndic, et abonne-toi pour les autres aides !",
+      "bg": "img/wallonie.jpg",
+      "cta": "Envoie-la à ton syndic"
+    }
+  ],
+  "credits": "Photo : Stratoswift (CC BY 4.0) – Wikimedia Commons"
+}
