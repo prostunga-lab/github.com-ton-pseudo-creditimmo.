@@ -1,0 +1,55 @@
+{
+  "slug": "bruxelles-prime-renolution-pompe-a-chaleur-6500-euros",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : renolution.brussels – Prime J4, chauffage via pompe à chaleur (consulté le 09/12/2026)",
+  "scenes": [
+    {
+      "text": "Tu chauffes encore au mazout à Bruxelles ? Une pompe à chaleur peut te rapporter jusqu'à 6.500 € de prime… et même plus !",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BRUXELLES · PRIME RENOLUTION",
+      "big": "6.500 €",
+      "sub": "pour une pompe à chaleur"
+    },
+    {
+      "text": "C'est la prime Renolution J4. Pour une pompe à chaleur air-eau : 4.500 €, 4.750 € ou 5.000 € par logement, selon tes revenus.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "POMPE À CHALEUR AIR-EAU",
+      "items": [
+        {"label": "Catégorie I", "value": "4.500 €", "pct": 90},
+        {"label": "Catégorie II", "value": "4.750 €", "pct": 95},
+        {"label": "Catégorie III", "value": "5.000 €", "pct": 100}
+      ]
+    },
+    {
+      "text": "Pour une pompe à chaleur sol-eau ou eau-eau, c'est encore plus : 5.800 €, 6.150 € ou 6.500 €.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "SOL-EAU OU EAU-EAU",
+      "items": [
+        {"label": "Catégorie I", "value": "5.800 €", "pct": 89},
+        {"label": "Catégorie II", "value": "6.150 €", "pct": 95},
+        {"label": "Catégorie III", "value": "6.500 €", "pct": 100}
+      ]
+    },
+    {
+      "text": "Et tu sors du mazout ? Bonus de 300 à 500 € pour une chaudière, et de 600 à 1.000 € pour un poêle au mazout ou au charbon.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BONUS SORTIE MAZOUT",
+      "big": "+ 1.000 €",
+      "sub": "maximum, pour un poêle au mazout ou au charbon"
+    },
+    {
+      "text": "Les règles : un bâtiment d'au moins 10 ans, une installation par une entreprise, et une demande dans les 12 mois après la facture finale. La prime ne dépasse jamais 90 % de la facture.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "LES CONDITIONS",
+      "big": "12 mois",
+      "sub": "pour introduire ta demande après la facture"
+    },
+    {
+      "text": "Tu passerais à la pompe à chaleur ? Dis-le en commentaire, et abonne-toi pour ne rater aucune aide !",
+      "bg": "img/bxl_grandplace.jpg",
+      "cta": "Mazout ou pompe à chaleur ?"
+    }
+  ],
+  "credits": "Photos : Celuici (CC BY-SA 4.0) ; Jean-Pol Grandmont (CC BY 2.5) ; Julian Lupyan (CC0) – Wikimedia Commons"
+}
