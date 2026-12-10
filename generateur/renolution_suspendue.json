@@ -1,0 +1,49 @@
+{
+  "slug": "bruxelles-primes-renolution-suspendues-factures-2025-2026",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Sources : be.brussels – Primes, fiscalité et financement à la rénovation ; Bruxelles Environnement – Les Primes RENOLUTION (consultés le 10/12/2026)",
+  "scenes": [
+    {
+      "text": "Tu comptes sur une prime Renolution pour rénover à Bruxelles ? Attention : 0 € pour les travaux facturés en 2025 ou en 2026 !",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BRUXELLES · ATTENTION",
+      "big": "0 €",
+      "sub": "de prime Renolution sur les factures 2025 et 2026"
+    },
+    {
+      "text": "Les primes Renolution sont suspendues : aucune décision pour 2025 ou 2026, et aucune demande possible. C'est la date de la facture finale qui compte.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "PRIMES RENOLUTION",
+      "big": "STOP",
+      "sub": "primes suspendues, aucune demande possible"
+    },
+    {
+      "text": "Correction : dans plusieurs de nos vidéos, nous avons cité des montants Renolution du régime 2024, aujourd'hui fermé. Désolé pour cette erreur.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "CORRECTION",
+      "big": "Régime 2024",
+      "sub": "les montants cités ne s'appliquent plus"
+    },
+    {
+      "text": "Ce qui reste : la TVA à 6 % au lieu de 21 %, pour rénover un logement de plus de 10 ans.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "CE QUI RESTE · 1",
+      "big": "TVA 6 %",
+      "sub": "au lieu de 21 % (logement de plus de 10 ans)"
+    },
+    {
+      "text": "Et le crédit Ecoreno du Fonds du Logement : un prêt rénovation à un taux de 2,5 % à 3,5 %, pour les propriétaires, futurs propriétaires et locataires.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "CE QUI RESTE · 2",
+      "big": "2,5 à 3,5 %",
+      "sub": "crédit Ecoreno pour rénover"
+    },
+    {
+      "text": "Tu attendais une prime Renolution ? Dis-le en commentaire, et abonne-toi pour savoir si elles reviennent !",
+      "bg": "img/bxl_grandplace.jpg",
+      "cta": "Tu attendais une prime ?"
+    }
+  ],
+  "credits": "Photos : Celuici (CC BY-SA 4.0) ; Jean-Pol Grandmont (CC BY 2.5) ; Julian Lupyan (CC0) – Wikimedia Commons"
+}
