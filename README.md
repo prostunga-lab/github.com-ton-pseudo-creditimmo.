@@ -61,3 +61,8 @@ node thumb.js img/bxl_grandplace.jpg "7 chiffres choc" "Immo belge&nbsp;: avant 
 - Information générale, jamais de conseil financier personnalisé ni de promesse de taux.
 - **Ne pas publier de contenu sur la prime Be Home** (consigne du propriétaire de la chaîne, 10/11/2026) : ni Short, ni vidéo longue, ni post LinkedIn, ni correctif.
 - **Titres YouTube : 100 caractères maximum** (emojis compris), sinon la publication échoue (« invalid or empty video title », vidéo longue du 22/11/2026).
+
+
+## ⚠️ Aides suspendues (à vérifier avant chaque Short « aides »)
+
+- **Bruxelles – Primes RENOLUTION : SUSPENDUES.** Aucune demande possible pour une facture de solde datée de 2025 ou 2026 (be.brussels, vérifié le 10/12/2026). Les pages renolution.brussels « … - 2024 » décrivent un régime clôturé : ne jamais en reprendre les montants comme s'ils étaient actuels. Toujours vérifier la date de validité du régime (pas seulement les montants) sur la page officielle.
