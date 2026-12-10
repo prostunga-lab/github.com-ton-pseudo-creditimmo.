@@ -1,0 +1,78 @@
+{
+  "slug": "bruxelles-precompte-reduction-10-pourcent-par-enfant-maintenue",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Sources : be.brussels (précompte immobilier, consulté le 10/12/2026) ; La DH, 27/10/2026",
+  "scenes": [
+    {
+      "text": "Bonne nouvelle pour les familles bruxelloises : 400 € de réduction de précompte sauvés !",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "BRUXELLES · PRÉCOMPTE IMMOBILIER",
+      "big": "400 €",
+      "sub": "exemple : 2 enfants, précompte de 2.000 €"
+    },
+    {
+      "text": "On t'avait parlé du projet de forfait de 125 € par enfant. Le gouvernement bruxellois y a renoncé. La réduction de 10 % par enfant est maintenue.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "MISE À JOUR",
+      "items": [
+        {
+          "label": "Forfait 125 € par enfant",
+          "value": "abandonné",
+          "pct": 0
+        },
+        {
+          "label": "10 % par enfant",
+          "value": "maintenu",
+          "pct": 0
+        }
+      ]
+    },
+    {
+      "text": "La condition : au moins 2 enfants domiciliés dans le logement au 1er janvier, et qui ouvrent le droit aux allocations familiales. Et 20 % par personne reconnue handicapée.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "QUI Y A DROIT ?",
+      "items": [
+        {
+          "label": "Par enfant (dès 2 enfants)",
+          "value": "-10 %",
+          "pct": 50
+        },
+        {
+          "label": "Par personne handicapée",
+          "value": "-20 %",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "Exemple : avec un précompte de 2.000 € et 3 enfants, tu gardes 600 € de réduction par an.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "EXEMPLE · PRÉCOMPTE DE 2.000 €",
+      "items": [
+        {
+          "label": "2 enfants (20 %)",
+          "value": "400 €",
+          "pct": 67
+        },
+        {
+          "label": "3 enfants (30 %)",
+          "value": "600 €",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "Et si tu es locataire ? Tu peux aussi y avoir droit : ton propriétaire doit alors déduire la réduction de ton loyer.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "💡 LOCATAIRES AUSSI",
+      "big": "LOCATAIRE",
+      "sub": "réduction déduite du loyer"
+    },
+    {
+      "text": "Tu savais que les locataires y avaient droit ? Dis-le en commentaire, et abonne-toi pour ne rien rater !",
+      "bg": "img/bxl_grandplace.jpg",
+      "cta": "Tu le savais ?"
+    }
+  ]
+}
