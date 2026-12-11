@@ -1,0 +1,54 @@
+{
+  "slug": "wallonie-prime-mebar-2000-euros-revenus-modestes",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : wallonie.be – Prime Mebar (mise à jour le 02/12/2026, consultée le 11/12/2026)",
+  "scenes": [
+    {
+      "text": "En Wallonie, jusqu'à 2.000 € pour changer tes châssis ou ta chaudière, et parfois le double !",
+      "bg": "img/wallonie.jpg",
+      "kicker": "WALLONIE · PRIME MEBAR",
+      "big": "2.000 €",
+      "sub": "et jusqu'au double dans certains cas"
+    },
+    {
+      "text": "C'est la prime Mebar, pour les ménages à revenu modeste. Elle finance les châssis et les portes extérieures, l'isolation, un poêle, une chaudière ou un chauffe-eau.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "QUELS TRAVAUX ?",
+      "items": [
+        {"label": "Châssis, portes extérieures", "value": "✓", "pct": 0},
+        {"label": "Isolation", "value": "✓", "pct": 0},
+        {"label": "Poêle, chaudière, chauffe-eau", "value": "✓", "pct": 0}
+      ]
+    },
+    {
+      "text": "Les plafonds de revenus : 2.402 € par mois pour un ménage, 1.777 € pour un isolé, et 1.185 € pour un cohabitant.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "PLAFONDS DE REVENUS / MOIS",
+      "items": [
+        {"label": "Ménage", "value": "2.402 €", "pct": 100},
+        {"label": "Isolé", "value": "1.777 €", "pct": 74},
+        {"label": "Cohabitant", "value": "1.185 €", "pct": 49}
+      ]
+    },
+    {
+      "text": "Le piège : il faut passer par le CPAS de ta commune avant tout achat et avant les travaux. Sinon, pas de prime.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "⚠️ LE PIÈGE",
+      "big": "CPAS",
+      "sub": "avant tout achat et tous travaux"
+    },
+    {
+      "text": "Tu es locataire ? C'est possible, avec l'accord de ton propriétaire si les travaux touchent au logement.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "💡 LOCATAIRES",
+      "big": "OUI",
+      "sub": "avec l'accord du propriétaire"
+    },
+    {
+      "text": "Tu connaissais la prime Mebar ? Partage à quelqu'un qui en a besoin, et abonne-toi pour d'autres aides !",
+      "bg": "img/wallonie.jpg",
+      "cta": "Tu connaissais ?"
+    }
+  ]
+}
