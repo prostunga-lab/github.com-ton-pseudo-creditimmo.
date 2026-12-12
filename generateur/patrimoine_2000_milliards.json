@@ -1,0 +1,52 @@
+{
+  "slug": "belgique-patrimoine-immobilier-2056-milliards-record",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : Banque nationale de Belgique, comptes nationaux, 11/12/2026",
+  "scenes": [
+    {
+      "text": "2.056 milliards d'euros ! C'est la valeur de l'immobilier des particuliers en Belgique. Un record absolu.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "BELGIQUE · RECORD HISTORIQUE",
+      "big": "2.056 MDS €",
+      "sub": "immobilier des particuliers, fin 2025"
+    },
+    {
+      "text": "Selon la Banque nationale, c'est la première fois qu'on dépasse les 2.000 milliards. Plus 4 % en un an.",
+      "bg": "img/gent.jpg",
+      "kicker": "BANQUE NATIONALE · 2025",
+      "big": "+4 %",
+      "sub": "en un an"
+    },
+    {
+      "text": "Et le plus cher, ce n'est pas la brique : les terrains pèsent 1.215 milliards, les bâtiments 841 milliards.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "TERRAIN OU BÂTIMENT ?",
+      "items": [
+        {"label": "Terrains", "value": "1.215 Mds €", "pct": 100},
+        {"label": "Bâtiments", "value": "841 Mds €", "pct": 69}
+      ]
+    },
+    {
+      "text": "En dix ans, la valeur a grimpé de 47,6 %. L'épargne et les placements, eux, pèsent 1.724 milliards.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "DEPUIS 2015",
+      "items": [
+        {"label": "Immobilier", "value": "2.056 Mds €", "pct": 100},
+        {"label": "Avoirs financiers", "value": "1.724 Mds €", "pct": 84}
+      ]
+    },
+    {
+      "text": "Bonne nouvelle pour les propriétaires. Mais pour un premier achat, la marche est de plus en plus haute.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "PREMIER ACHAT : PLUS DUR",
+      "big": "+47,6 %",
+      "sub": "de valeur en dix ans"
+    },
+    {
+      "text": "Ta maison vaut plus qu'il y a dix ans ? Dis-le en commentaire, et abonne-toi pour suivre l'actu immo !",
+      "bg": "img/gent.jpg",
+      "cta": "Et toi ?"
+    }
+  ]
+}

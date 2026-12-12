@@ -1,0 +1,53 @@
+{
+  "slug": "uccle-precompte-immobilier-reduction-80-euros-automatique-2027",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : BX1, 11/12/2026 – commune d'Uccle",
+  "scenes": [
+    {
+      "text": "80 € de moins sur ton précompte immobilier, sans rien demander ! C'est ce que promet Uccle dès 2027.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "UCCLE · PRÉCOMPTE IMMOBILIER",
+      "big": "-80 €",
+      "sub": "automatique dès 2027"
+    },
+    {
+      "text": "Pour qui ? Les propriétaires domiciliés dans leur logement à Uccle, et qui paient le précompte pour ce bien.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "LES CONDITIONS",
+      "items": [
+        {"label": "Propriétaire du logement", "value": "✓", "pct": 0},
+        {"label": "Domicilié à cette adresse", "value": "✓", "pct": 0},
+        {"label": "Redevable du précompte", "value": "✓", "pct": 0}
+      ]
+    },
+    {
+      "text": "La nouveauté : aucun formulaire. La réduction sera appliquée automatiquement, pour ne plus oublier personne.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "LA NOUVEAUTÉ",
+      "big": "D'OFFICE",
+      "sub": "aucun formulaire à remplir"
+    },
+    {
+      "text": "Revenus modestes et aucun autre bien ? Une prime complémentaire de 80 à 250 € est possible, mais elle, il faudra la demander.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "EN PLUS · SOUS CONDITIONS",
+      "items": [
+        {"label": "Réduction de base", "value": "80 €", "pct": 32},
+        {"label": "Prime complémentaire max", "value": "250 €", "pct": 100}
+      ]
+    },
+    {
+      "text": "Les règles pour 2027 seront publiées par la commune à partir du 1er mars 2027. En attendant, les primes de 2026 restent valables.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "📅 À SURVEILLER",
+      "big": "1ER MARS",
+      "sub": "publication du règlement 2027"
+    },
+    {
+      "text": "Ta commune fait-elle pareil ? Dis-le en commentaire, et abonne-toi pour ne rater aucune aide !",
+      "bg": "img/bxl_grandplace.jpg",
+      "cta": "Et ta commune ?"
+    }
+  ]
+}
