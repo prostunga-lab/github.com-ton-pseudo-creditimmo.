@@ -1,0 +1,73 @@
+{
+  "slug": "bruxelles-7500-logements-par-an-penurie-33500",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Sources : BX1 et Bruzz, 11/12/2026 – livre blanc d'Embuild.brussels, de l'UPSI et du G30",
+  "scenes": [
+    {
+      "text": "Il manque 33.500 logements à Bruxelles ! Et le secteur dit qu'il faudrait en construire 7.500 par an.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BRUXELLES · PÉNURIE DE LOGEMENTS",
+      "big": "33.500",
+      "sub": "logements manquants"
+    },
+    {
+      "text": "Pourquoi 7.500 ? Pour résorber ce déficit, et absorber les 4.130 nouveaux ménages qui arrivent chaque année.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "LE CALCUL DU SECTEUR",
+      "items": [
+        {
+          "label": "Nouveaux ménages / an",
+          "value": "4.130",
+          "pct": 55
+        },
+        {
+          "label": "Logements à produire / an",
+          "value": "7.500",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "Enseignants, infirmières, pompiers ou chauffeurs de bus gagnent trop pour un logement social, mais pas assez pour le privé. Alors, la classe moyenne quitte Bruxelles.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "LA CLASSE MOYENNE COINCÉE",
+      "big": "TROP RICHE",
+      "sub": "pour le social, pas assez pour le privé"
+    },
+    {
+      "text": "Parmi les 12 propositions : des terrains publics en bail de longue durée, des permis plus rapides, et la TVA à 6 % pour le neuf abordable.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "12 PROPOSITIONS · DONT",
+      "items": [
+        {
+          "label": "Terrains publics en bail long",
+          "value": "✓",
+          "pct": 0
+        },
+        {
+          "label": "Permis plus rapides",
+          "value": "✓",
+          "pct": 0
+        },
+        {
+          "label": "TVA neuf abordable",
+          "value": "6 %",
+          "pct": 0
+        }
+      ]
+    },
+    {
+      "text": "Attention : ce sont des propositions du secteur. Rien n'est décidé pour l'instant.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "⚠️ PAS ENCORE DÉCIDÉ",
+      "big": "PROJET",
+      "sub": "Embuild.brussels, UPSI et G30"
+    },
+    {
+      "text": "Tu as dû quitter Bruxelles pour te loger ? Dis-le en commentaire, et abonne-toi pour suivre l'actu immo !",
+      "bg": "img/bxl_grandplace.jpg",
+      "cta": "Et toi ?"
+    }
+  ]
+}
