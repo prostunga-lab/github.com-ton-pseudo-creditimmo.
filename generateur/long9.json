@@ -1,0 +1,194 @@
+{
+  "slug": "immo-belge-7-chiffres-semaine-2026-12-13",
+  "format": "long",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+3%",
+  "source": "Sources : BNB, IPI/Federia, Statbel, BX1, Bruzz, wallonie.be, vlaanderen.be, be.brussels, Bruxelles Environnement, TF1 Info/AFP (décembre 2026)",
+  "credits": "Photos : Julian Lupyan (CC0) ; Celuici (CC BY-SA 4.0) ; Jean-Pol Grandmont (CC BY 2.5) ; Fred Romero (CC BY 2.0) ; TheGoodEndedHappily (CC BY 4.0) ; Stratoswift (CC BY 4.0) ; Mélioratif (CC BY-SA 4.0) – Wikimedia Commons",
+  "scenes": [
+    {
+      "text": "Un record à plus de 2.000 milliards, des copropriétés sans syndic, des aides à saisir dans les trois Régions… Cette semaine, l'immobilier belge a bougé. Voici les 7 chiffres à retenir, et le numéro 1 concerne presque tous les propriétaires.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "IMMO BELGE · LA SEMAINE",
+      "big": "7 chiffres",
+      "sub": "à connaître avant d'acheter, de rénover ou de louer"
+    },
+    {
+      "text": "On commence par le numéro 7, en Flandre.",
+      "bg": "img/gent.jpg",
+      "chapter": "N°7",
+      "title": "2.500 € pour adapter ta maison après 65 ans"
+    },
+    {
+      "text": "Tu as 65 ans ou plus et tu vis en Flandre ? L'aanpassingspremie rembourse 50 % de tes factures, avec un maximum de 1.250 € par catégorie de travaux. Soit jusqu'à 2.500 € au total.",
+      "bg": "img/gent.jpg",
+      "kicker": "FLANDRE · AANPASSINGSPREMIE",
+      "big": "2.500 €",
+      "sub": "maximum, pour deux catégories de travaux"
+    },
+    {
+      "text": "Un monte-escalier, une douche de plain-pied… Les revenus ne doivent pas dépasser 39.300 € pour une personne seule, ou 55.010 € pour un couple. Et les factures doivent atteindre au moins 1.200 €.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "LES CONDITIONS 2026",
+      "items": [
+        {"label": "Isolé", "value": "39.300 €", "pct": 71},
+        {"label": "Couple", "value": "55.010 €", "pct": 100}
+      ]
+    },
+    {
+      "text": "Numéro 6, direction la Wallonie.",
+      "bg": "img/wallonie.jpg",
+      "chapter": "N°6",
+      "title": "2.000 € de prime Mebar pour les revenus modestes"
+    },
+    {
+      "text": "La prime Mebar finance jusqu'à 2.000 € de travaux économiseurs d'énergie : châssis, isolation, chaudière, chauffe-eau. Le montant peut même être doublé dans certains cas.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "WALLONIE · PRIME MEBAR",
+      "big": "2.000 €",
+      "sub": "jusqu'à, et parfois doublé"
+    },
+    {
+      "text": "Le plafond : 2.402,26 € par mois pour un ménage. Et surtout, passe par le CPAS de ta commune avant tout achat et tous travaux.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "⚠️ L'ERREUR À ÉVITER",
+      "big": "CPAS D'ABORD",
+      "sub": "avant tout achat et tous travaux"
+    },
+    {
+      "text": "Numéro 5 : une commune bruxelloise baisse ton précompte.",
+      "bg": "img/bxl_panorama.jpg",
+      "chapter": "N°5",
+      "title": "Uccle : 80 € de moins, sans formulaire"
+    },
+    {
+      "text": "Dès 2027, les propriétaires qui habitent leur logement à Uccle auront automatiquement 80 € de réduction sur leur précompte immobilier. Et une prime complémentaire de 80 à 250 € est possible pour les revenus modestes, sur demande.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "UCCLE · DÈS 2027",
+      "items": [
+        {"label": "Réduction automatique", "value": "80 €", "pct": 32},
+        {"label": "Prime complémentaire max", "value": "250 €", "pct": 100}
+      ]
+    },
+    {
+      "text": "Numéro 4 : une bonne nouvelle pour les appartements wallons.",
+      "bg": "img/wallonie.jpg",
+      "chapter": "N°4",
+      "title": "750.000 € à 0 % pour rénover ta copropriété"
+    },
+    {
+      "text": "En Wallonie, l'association des copropriétaires peut emprunter à taux zéro pour rénover les parties communes : jusqu'à 60.000 € par logement, et un plafond global de 750.000 € à partir de 20 lots.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "WALLONIE · RÉNOPRÊT COPROPRIÉTÉ",
+      "items": [
+        {"label": "Moins de 20 lots", "value": "600.000 €", "pct": 80},
+        {"label": "À partir de 20 lots", "value": "750.000 €", "pct": 100}
+      ]
+    },
+    {
+      "text": "Mais il faut d'abord un audit spécifique aux immeubles à appartements, et les travaux doivent suivre ses recommandations.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "LA CONDITION",
+      "big": "AUDIT D'ABORD",
+      "sub": "spécifique aux immeubles à appartements"
+    },
+    {
+      "text": "Justement, numéro 3 : qui gère ton immeuble ?",
+      "bg": "img/ixelles_artisans.jpg",
+      "chapter": "N°3",
+      "title": "40 % des copropriétés sans syndic enregistré"
+    },
+    {
+      "text": "Selon l'IPI et Federia, les syndics agréés sont passés de 2.635 à 2.286 en deux ans : moins 13 %. Pendant ce temps, la Belgique a gagné 38.437 appartements en un an.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "SYNDICS AGRÉÉS IPI",
+      "items": [
+        {"label": "Octobre 2024", "value": "2.635", "pct": 100},
+        {"label": "Octobre 2026", "value": "2.286", "pct": 87}
+      ]
+    },
+    {
+      "text": "Résultat : 40 % des copropriétés n'ont pas de syndic enregistré. Or, la loi en impose un dès deux propriétaires. Sans professionnel, c'est souvent un copropriétaire bénévole qui s'en charge, avec la responsabilité qui va avec.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "COPROPRIÉTÉ",
+      "big": "40 %",
+      "sub": "sans syndic enregistré"
+    },
+    {
+      "text": "Numéro 2 : Bruxelles manque de logements.",
+      "bg": "img/bxl_panorama.jpg",
+      "chapter": "N°2",
+      "title": "33.500 logements manquants à Bruxelles"
+    },
+    {
+      "text": "Selon un livre blanc d'Embuild.brussels, de l'UPSI et du G30, il manque 33.500 logements à Bruxelles. Il faudrait en produire environ 7.500 par an. Le secteur demande notamment une TVA à 6 % pour le neuf abordable.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "BRUXELLES · PÉNURIE",
+      "items": [
+        {"label": "Logements manquants", "value": "33.500", "pct": 100},
+        {"label": "À produire chaque année", "value": "7.500", "pct": 22}
+      ]
+    },
+    {
+      "text": "Attention : ce sont des propositions du secteur. Rien n'est décidé.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "⚠️ PAS ENCORE DÉCIDÉ",
+      "big": "PROJET",
+      "sub": "propositions du secteur"
+    },
+    {
+      "text": "Et le numéro 1 : un record historique.",
+      "bg": "img/antwerpen.jpg",
+      "chapter": "N°1",
+      "title": "2.056 milliards € d'immobilier"
+    },
+    {
+      "text": "Selon la Banque nationale, l'immobilier des particuliers en Belgique vaut 2.056 milliards d'euros fin 2025. C'est la première fois qu'on dépasse les 2.000 milliards. Plus 4 % en un an, et plus 47,6 % en dix ans.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "BANQUE NATIONALE · FIN 2025",
+      "big": "2.056 MDS €",
+      "sub": "+47,6 % en dix ans"
+    },
+    {
+      "text": "Les terrains pèsent 1.215 milliards, les bâtiments 841 milliards. Bonne nouvelle pour les propriétaires, mais pour un premier achat, la marche est de plus en plus haute.",
+      "bg": "img/gent.jpg",
+      "kicker": "TERRAIN OU BÂTIMENT ?",
+      "items": [
+        {"label": "Terrains", "value": "1.215 Mds €", "pct": 100},
+        {"label": "Bâtiments", "value": "841 Mds €", "pct": 69}
+      ]
+    },
+    {
+      "text": "Avant de partir, trois points importants.",
+      "bg": "img/bxl_grandplace.jpg",
+      "chapter": "À SAVOIR",
+      "title": "Ce qui change pour toi"
+    },
+    {
+      "text": "Un : à Bruxelles, les primes Renolution sont suspendues. Aucune demande possible pour les travaux facturés en 2025 ou en 2026. Nous avions cité des montants de l'ancien régime : désolés pour cette erreur.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "⚠️ CORRECTION · BRUXELLES",
+      "big": "0 €",
+      "sub": "primes Renolution suspendues"
+    },
+    {
+      "text": "Deux : toujours à Bruxelles, la réduction de précompte de 10 % par enfant est maintenue, dès deux enfants. Le projet de forfait de 125 € a été abandonné.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "BRUXELLES · PRÉCOMPTE",
+      "big": "10 %",
+      "sub": "par enfant, dès deux enfants"
+    },
+    {
+      "text": "Trois : le gouvernement fédéral est tombé ce samedi, faute d'accord sur le budget. Les mesures fédérales qui n'ont pas encore été votées deviennent donc incertaines.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "🚨 CRISE FÉDÉRALE",
+      "big": "INCERTAIN",
+      "sub": "pour les mesures non votées"
+    },
+    {
+      "text": "Lequel de ces 7 chiffres te surprend le plus ? Dis-le en commentaire, partage la vidéo avec quelqu'un qui achète ou qui rénove, et abonne-toi pour suivre l'actu immo belge chaque jour.",
+      "bg": "img/bxl_panorama.jpg",
+      "cta": "Quel chiffre te surprend ?"
+    }
+  ]
+}
