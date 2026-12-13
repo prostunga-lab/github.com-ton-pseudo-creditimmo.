@@ -1,0 +1,58 @@
+{
+  "slug": "belgique-penurie-syndics-moins-13-pourcent-40-pourcent-coproprietes-sans-syndic",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : IPI, Federia et Fonds 323, communiqué du 12/12/2026 – chiffres IPI et Statbel",
+  "scenes": [
+    {
+      "text": "40 % des copropriétés belges n'ont aucun syndic enregistré ! Et la tienne ?",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "COPROPRIÉTÉ · ALERTE",
+      "big": "40 %",
+      "sub": "des copropriétés sans syndic enregistré"
+    },
+    {
+      "text": "Les syndics agréés se font rares : 2.635 il y a deux ans, 2.286 aujourd'hui. Moins 13 %.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "SYNDICS AGRÉÉS IPI",
+      "items": [
+        {
+          "label": "Octobre 2024",
+          "value": "2.635",
+          "pct": 100
+        },
+        {
+          "label": "Octobre 2026",
+          "value": "2.286",
+          "pct": 87
+        }
+      ]
+    },
+    {
+      "text": "Pendant ce temps, la Belgique a gagné 38.437 appartements en un an. Environ 105 par jour !",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "STATBEL · EN UN AN",
+      "big": "+105 / JOUR",
+      "sub": "38.437 appartements en plus"
+    },
+    {
+      "text": "Or, dès deux propriétaires, la loi impose un syndic. Sans professionnel, c'est souvent un copropriétaire bénévole qui s'y colle.",
+      "bg": "img/gent.jpg",
+      "kicker": "CE QUE DIT LA LOI",
+      "big": "2 PROPRIOS",
+      "sub": "= syndic obligatoire"
+    },
+    {
+      "text": "Avec la responsabilité des comptes et des travaux. Au total, 49 % des copropriétés ne sont pas gérées par un pro.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "GÉRÉES SANS PRO",
+      "big": "49 %",
+      "sub": "des copropriétés sans agent-syndic"
+    },
+    {
+      "text": "Ton immeuble a-t-il un syndic pro ou bénévole ? Dis-le en commentaire, et abonne-toi !",
+      "bg": "img/bxl_grandplace.jpg",
+      "cta": "Et chez toi ?"
+    }
+  ]
+}
