@@ -1,0 +1,88 @@
+{
+ "slug": "bruxelles-credit-ecoreno-renovation-2-5-pourcent-fonds-du-logement",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+5%",
+ "source": "Source : fonds.brussels – Crédit ECORENO (consulté le 14/12/2026)",
+ "scenes": [
+  {
+   "text": "Rénover à Bruxelles avec un prêt public à 2,5 % ? C'est possible !",
+   "bg": "img/bxl_panorama.jpg",
+   "kicker": "BRUXELLES · CRÉDIT ECORENO",
+   "big": "2,5 %",
+   "sub": "pour rénover ton logement"
+  },
+  {
+   "text": "C'est le crédit ECORENO du Fonds du Logement bruxellois : isolation, pompe à chaleur, panneaux solaires, électricité, toiture…",
+   "bg": "img/ixelles_artnouveau.jpg",
+   "kicker": "QUELS TRAVAUX ?",
+   "items": [
+    {
+     "label": "Isolation, pompe à chaleur",
+     "value": "✓",
+     "pct": 0
+    },
+    {
+     "label": "Panneaux photovoltaïques",
+     "value": "✓",
+     "pct": 0
+    },
+    {
+     "label": "Électricité, toiture",
+     "value": "✓",
+     "pct": 0
+    }
+   ]
+  },
+  {
+   "text": "Deux formules : un crédit conso de 1.500 à 25.000 €, sans frais, sur 10 ans max. Ou un crédit hypothécaire, jusqu'à 30 ans.",
+   "bg": "img/bxl_grandplace.jpg",
+   "kicker": "DEUX FORMULES",
+   "items": [
+    {
+     "label": "Conso : 1.500 à 25.000 €",
+     "value": "10 ans",
+     "pct": 35
+    },
+    {
+     "label": "Hypothécaire",
+     "value": "30 ans",
+     "pct": 100
+    }
+   ]
+  },
+  {
+   "text": "Le taux : 2,5 % sous 45.600 € imposables seul, ou 60.600 € en couple. Au-delà, 3,5 %.",
+   "bg": "img/ixelles_artisans.jpg",
+   "kicker": "SANS PERSONNE À CHARGE",
+   "items": [
+    {
+     "label": "Seul < 45.600 €",
+     "value": "2,5 %",
+     "pct": 60
+    },
+    {
+     "label": "Couple < 60.600 €",
+     "value": "2,5 %",
+     "pct": 60
+    },
+    {
+     "label": "Au-delà",
+     "value": "3,5 %",
+     "pct": 85
+    }
+   ]
+  },
+  {
+   "text": "Plafond : 94.034 € en couple, plus 5.000 € par enfant. Ouvert aux propriétaires, futurs acheteurs, et même aux locataires, sous conditions.",
+   "bg": "img/bxl_panorama.jpg",
+   "kicker": "POUR QUI ?",
+   "big": "94.034 €",
+   "sub": "plafond couple sans enfant"
+  },
+  {
+   "text": "Tu rénoves bientôt ? Dis-le en commentaire et abonne-toi !",
+   "bg": "img/ixelles_artnouveau.jpg",
+   "cta": "Tu rénoves en 2027 ?"
+  }
+ ]
+}
