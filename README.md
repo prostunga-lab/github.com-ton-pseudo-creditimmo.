@@ -66,3 +66,6 @@ node thumb.js img/bxl_grandplace.jpg "7 chiffres choc" "Immo belge&nbsp;: avant 
 ## ⚠️ Aides suspendues (à vérifier avant chaque Short « aides »)
 
 - **Bruxelles – Primes RENOLUTION : SUSPENDUES.** Aucune demande possible pour une facture de solde datée de 2025 ou 2026 (be.brussels, vérifié le 10/12/2026). Les pages renolution.brussels « … - 2024 » décrivent un régime clôturé : ne jamais en reprendre les montants comme s'ils étaient actuels. Toujours vérifier la date de validité du régime (pas seulement les montants) sur la page officielle.
+
+## Piège YouTube
+Ne jamais mettre les caractères < ou > dans la description d'une vidéo YouTube : la publication part en ERROR « invalid video description ». Écrire « sous », « moins de », « plus de ».
