@@ -1,0 +1,83 @@
+{
+ "slug": "credit-hypothecaire-250000-euros-77-euros-de-plus-par-mois-crise-politique-taux",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+5%",
+ "source": "Sources : La Libre (baromètre Immotheker), 15/12/2026 – Trends-Tendances, 15/12/2026",
+ "scenes": [
+  {
+   "text": "77 € de plus par mois pour le même crédit qu'il y a un an ! Et la crise politique n'arrange rien.",
+   "bg": "img/bxl_panorama.jpg",
+   "kicker": "CRÉDIT DE 250.000 € SUR 25 ANS",
+   "big": "+77 €",
+   "sub": "par mois en un an"
+  },
+  {
+   "text": "Selon le baromètre Immotheker, pour 250.000 € sur 25 ans, le taux atteint 4,48 % : 0,58 point de plus en un an, et 23.200 € de surcoût au total.",
+   "bg": "img/antwerpen.jpg",
+   "kicker": "EN UN AN",
+   "items": [
+    {
+     "label": "Taux actuel",
+     "value": "4,48 %",
+     "pct": 90
+    },
+    {
+     "label": "Hausse",
+     "value": "+0,58 pt",
+     "pct": 30
+    },
+    {
+     "label": "Surcoût total",
+     "value": "23.200 €",
+     "pct": 55
+    }
+   ]
+  },
+  {
+   "text": "Sur cinq ans : 342 € de plus par mois. Les salaires ont compensé en grande partie, avec environ +21 %.",
+   "bg": "img/gent.jpg",
+   "kicker": "EN CINQ ANS",
+   "items": [
+    {
+     "label": "Mensualité",
+     "value": "+342 €",
+     "pct": 80
+    },
+    {
+     "label": "Salaires (CP200)",
+     "value": "+20,67 %",
+     "pct": 40
+    }
+   ]
+  },
+  {
+   "text": "Le 14 décembre, après la chute du gouvernement, l'État belge empruntait à 10 ans à 4,06 %, contre environ 3,5 % il y a six mois.",
+   "bg": "img/bxl_grandplace.jpg",
+   "kicker": "TAUX BELGE À 10 ANS",
+   "big": "4,06 %",
+   "sub": "contre environ 3,5 % il y a six mois"
+  },
+  {
+   "text": "Taux fixe ? Rien ne change pour toi. Taux variable ? Ta mensualité peut monter à la prochaine révision.",
+   "bg": "img/ixelles_artnouveau.jpg",
+   "kicker": "TON CRÉDIT",
+   "items": [
+    {
+     "label": "Taux fixe",
+     "value": "inchangé",
+     "pct": 0
+    },
+    {
+     "label": "Taux variable",
+     "value": "peut monter",
+     "pct": 70
+    }
+   ]
+  },
+  {
+   "text": "Tu achètes maintenant ou tu attends ? Dis-le en commentaire et abonne-toi !",
+   "bg": "img/bxl_panorama.jpg",
+   "cta": "Acheter maintenant ou attendre ?"
+  }
+ ]
+}
