@@ -1,0 +1,73 @@
+{
+ "slug": "bruxelles-pret-reno-boost-0-pourcent-60000-euros-renovation-janvier-2027",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+5%",
+ "source": "Source : Belga via La DH, 17/12/2026 (annonce du gouvernement bruxellois)",
+ "scenes": [
+  {
+   "text": "Jusqu'à 60.000 € à 0 % pour rénover ton logement à Bruxelles ! C'est le nouveau prêt Reno-Boost, dès janvier.",
+   "bg": "img/bxl_panorama.jpg",
+   "kicker": "NOUVEAU À BRUXELLES",
+   "big": "60.000 € à 0 %",
+   "sub": "prêt Reno-Boost, dès janvier"
+  },
+  {
+   "text": "Ménage qui gagne moins de 47.100 € par an ? Taux zéro. Jusqu'à 76.407 € ? Taux de 2,5 %. Et ces plafonds montent de 5.000 € par personne à charge.",
+   "bg": "img/ixelles_artnouveau.jpg",
+   "kicker": "QUEL TAUX POUR TOI ?",
+   "items": [
+    {
+     "label": "Moins de 47.100 €",
+     "value": "0 %",
+     "pct": 5
+    },
+    {
+     "label": "Jusqu'à 76.407 €",
+     "value": "2,5 %",
+     "pct": 50
+    },
+    {
+     "label": "Plafond par personne à charge",
+     "value": "+5.000 €",
+     "pct": 30
+    }
+   ]
+  },
+  {
+   "text": "Tu peux emprunter jusqu'à 60.000 €, contre 25.000 € avant. Sans apport, et l'argent arrive dès le début des travaux.",
+   "bg": "img/bxl_grandplace.jpg",
+   "kicker": "MONTANT",
+   "items": [
+    {
+     "label": "Avant",
+     "value": "25.000 €",
+     "pct": 40
+    },
+    {
+     "label": "Reno-Boost",
+     "value": "60.000 €",
+     "pct": 100
+    }
+   ]
+  },
+  {
+   "text": "Remboursement sur 20 ans maximum pour les petits revenus, sous conditions, et sur 10 ans pour les revenus moyens.",
+   "bg": "img/ixelles_artisans.jpg",
+   "kicker": "DURÉE",
+   "big": "20 ans max",
+   "sub": "10 ans pour les revenus moyens – prêt du Fonds du Logement"
+  },
+  {
+   "text": "Pourquoi ? Avec les primes Renolution, près d'un quart du budget des propriétaires occupants est allé aux 5 à 7 % des ménages les plus aisés.",
+   "bg": "img/bxl_panorama.jpg",
+   "kicker": "LE CONSTAT",
+   "big": "1/4 du budget",
+   "sub": "aux ménages les plus aisés"
+  },
+  {
+   "text": "Tu vas en profiter pour rénover ? Dis-le en commentaire et abonne-toi !",
+   "bg": "img/ixelles_artnouveau.jpg",
+   "cta": "Tu vas rénover en 2027 ?"
+  }
+ ]
+}
