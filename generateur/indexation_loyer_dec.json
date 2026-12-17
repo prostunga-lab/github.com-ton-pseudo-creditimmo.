@@ -1,0 +1,73 @@
+{
+ "slug": "indexation-loyer-belgique-plus-4-7-pourcent-indice-sante-novembre-2026",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+5%",
+ "source": "Source : Statbel, indice des prix de novembre 2026 (27/11/2026) et calculateur de loyer",
+ "scenes": [
+  {
+   "text": "Locataire ? Ton loyer peut grimper de 4,7 % en décembre ! Voici pourquoi.",
+   "bg": "img/bxl_panorama.jpg",
+   "kicker": "INDEXATION DU LOYER",
+   "big": "+4,7 %",
+   "sub": "si ton bail a démarré en décembre"
+  },
+  {
+   "text": "Le loyer suit l'indice santé, pas l'inflation classique. Selon Statbel, il a pris 4,70 % en un an, en novembre.",
+   "bg": "img/gent.jpg",
+   "kicker": "STATBEL, NOVEMBRE 2026",
+   "items": [
+    {
+     "label": "Inflation",
+     "value": "5,09 %",
+     "pct": 85
+    },
+    {
+     "label": "Indice santé",
+     "value": "4,70 %",
+     "pct": 78
+    },
+    {
+     "label": "Loyers du marché",
+     "value": "3,18 %",
+     "pct": 53
+    }
+   ]
+  },
+  {
+   "text": "Exemple : ton bail a pris cours en décembre, et tu paies 900 €. Après indexation, environ 942 €, soit 42 € de plus par mois.",
+   "bg": "img/antwerpen.jpg",
+   "kicker": "EXEMPLE",
+   "big": "900 € → 942 €",
+   "sub": "environ +42 € par mois"
+  },
+  {
+   "text": "Pas automatique : le propriétaire doit le demander par écrit. À Bruxelles ou en Flandre, pas plus de trois mois en arrière.",
+   "bg": "img/bxl_grandplace.jpg",
+   "kicker": "À SAVOIR",
+   "items": [
+    {
+     "label": "Demande écrite",
+     "value": "obligatoire",
+     "pct": 60
+    },
+    {
+     "label": "Rétroactif (Bxl, Flandre)",
+     "value": "3 mois max",
+     "pct": 30
+    }
+   ]
+  },
+  {
+   "text": "Mauvais PEB ? Selon ta région et ton bail, un calcul réduit peut s'appliquer. Vérifie sur le calculateur de Statbel.",
+   "bg": "img/wallonie.jpg",
+   "kicker": "LOGEMENT ÉNERGIVORE",
+   "big": "Calcul réduit",
+   "sub": "selon ta région et ton bail"
+  },
+  {
+   "text": "Ton loyer a déjà été indexé cette année ? Dis-le en commentaire et abonne-toi !",
+   "bg": "img/ixelles_artnouveau.jpg",
+   "cta": "Ton loyer a été indexé ?"
+  }
+ ]
+}
