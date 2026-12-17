@@ -1,0 +1,53 @@
+{
+ "slug": "bce-hausse-taux-2-75-pourcent-decembre-2026-impact-credit-hypothecaire-belgique",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+5%",
+ "source": "Sources : BCE, taux directeurs officiels (17/12/2026) – AFP, 17/12/2026 – Statbel (inflation de novembre)",
+ "scenes": [
+  {
+   "text": "La BCE vient de relever ses taux pour la troisième fois cette année ! Ton crédit va-t-il coûter plus cher ?",
+   "bg": "img/bxl_panorama.jpg",
+   "kicker": "BCE, 17 DÉCEMBRE",
+   "big": "2,75 %",
+   "sub": "taux de dépôt, dès le 23 décembre"
+  },
+  {
+   "text": "Juin, septembre, décembre : un quart de point à chaque fois. Le taux de dépôt atteint 2,75 %, son plus haut niveau depuis février 2025.",
+   "bg": "img/gent.jpg",
+   "kicker": "TROIS HAUSSES EN 2026",
+   "items": [
+    {"label": "Juin", "value": "2,25 %", "pct": 60},
+    {"label": "Septembre", "value": "2,50 %", "pct": 75},
+    {"label": "Décembre", "value": "2,75 %", "pct": 90}
+   ]
+  },
+  {
+   "text": "Pourquoi ? Pour freiner l'inflation, poussée par l'énergie. En Belgique, elle atteint 5,09 % en novembre.",
+   "bg": "img/antwerpen.jpg",
+   "kicker": "INFLATION BELGE",
+   "big": "5,09 %",
+   "sub": "en novembre, selon Statbel"
+  },
+  {
+   "text": "Ton crédit est à taux fixe ? Rien ne change, ta mensualité reste la même jusqu'au bout.",
+   "bg": "img/ixelles_artnouveau.jpg",
+   "kicker": "TAUX FIXE",
+   "big": "Inchangé",
+   "sub": "jusqu'à la fin du crédit"
+  },
+  {
+   "text": "Taux variable ? Il peut monter à la prochaine révision, mais il ne peut jamais dépasser le double du taux de départ. Et si tu empruntes bientôt, compare plusieurs banques.",
+   "bg": "img/bxl_grandplace.jpg",
+   "kicker": "TAUX VARIABLE ET NOUVEAU CRÉDIT",
+   "items": [
+    {"label": "Taux variable", "value": "à la révision", "pct": 65},
+    {"label": "Plafond", "value": "2 x le taux de départ", "pct": 100}
+   ]
+  },
+  {
+   "text": "Taux fixe ou variable, tu as choisi quoi ? Dis-le en commentaire et abonne-toi !",
+   "bg": "img/bxl_panorama.jpg",
+   "cta": "Taux fixe ou variable ?"
+  }
+ ]
+}
