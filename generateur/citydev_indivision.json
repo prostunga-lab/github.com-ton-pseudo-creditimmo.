@@ -1,0 +1,88 @@
+{
+ "slug": "bruxelles-citydev-achat-indivision-payer-70-pourcent-du-prix-logement",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+5%",
+ "source": "Source : citydev.brussels, « Acheter en indivision », consulté le 18/12/2026",
+ "scenes": [
+  {
+   "text": "Devenir propriétaire à Bruxelles en payant 70 % du prix ? C'est la nouvelle formule de citydev.",
+   "bg": "img/bxl_panorama.jpg",
+   "kicker": "AIDE À L'ACHAT À BRUXELLES",
+   "big": "70 % du prix",
+   "sub": "achat en indivision avec citydev"
+  },
+  {
+   "text": "Exemple de citydev : un logement à 300.000 €. Tu achètes 70 %, soit 210.000 €. Citydev garde les 30 % restants.",
+   "bg": "img/ixelles_artnouveau.jpg",
+   "kicker": "EXEMPLE",
+   "items": [
+    {
+     "label": "Prix du logement",
+     "value": "300.000 €",
+     "pct": 100
+    },
+    {
+     "label": "Ta part (70 %)",
+     "value": "210.000 €",
+     "pct": 70
+    },
+    {
+     "label": "Part citydev (30 %)",
+     "value": "90.000 €",
+     "pct": 30
+    }
+   ]
+  },
+  {
+   "text": "Tu as l'usage exclusif du logement, sans loyer pour sa part. Mais tu paies tous les frais : précompte, charges et entretien.",
+   "bg": "img/bxl_grandplace.jpg",
+   "kicker": "TES DROITS, TES FRAIS",
+   "items": [
+    {
+     "label": "Loyer pour sa part",
+     "value": "0 €",
+     "pct": 0
+    },
+    {
+     "label": "Frais du logement",
+     "value": "100 % pour toi",
+     "pct": 100
+    }
+   ]
+  },
+  {
+   "text": "L'indivision dure 50 ans, jusqu'à 99 ans si tu le demandes. Après 10 ans, tu peux racheter sa part, au prix du marché.",
+   "bg": "img/ixelles_artisans.jpg",
+   "kicker": "DURÉE",
+   "big": "50 ans",
+   "sub": "rachat possible après 10 ans"
+  },
+  {
+   "text": "Conditions : ne pas déjà être propriétaire, t'inscrire au registre de citydev et respecter un plafond de revenus.",
+   "bg": "img/bxl_panorama.jpg",
+   "kicker": "CONDITIONS",
+   "items": [
+    {
+     "label": "Pas déjà propriétaire",
+     "value": "obligatoire",
+     "pct": 100
+    },
+    {
+     "label": "Inscription au registre",
+     "value": "obligatoire",
+     "pct": 100
+    },
+    {
+     "label": "Plafond de revenus",
+     "value": "selon le projet",
+     "pct": 60
+    }
+   ]
+  },
+  {
+   "text": "Acheter à 70 %, bonne idée ou piège ? Dis-le en commentaire et abonne-toi !",
+   "bg": "img/ixelles_artnouveau.jpg",
+   "cta": "Bonne idée ou piège ?"
+  }
+ ]
+}
