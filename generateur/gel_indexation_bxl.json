@@ -1,0 +1,50 @@
+{
+ "slug": "bruxelles-gel-indexation-loyer-peb-f-g-2028-renovation-obligatoire-2033",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+5%",
+ "source": "Source : communiqué du cabinet Ans Persoons et BX1, 18/12/2026",
+ "scenes": [
+  {
+   "text": "Propriétaire à Bruxelles ? Si ton logement est classé PEB F ou G, tu ne pourras bientôt plus indexer le loyer.",
+   "bg": "img/bxl_panorama.jpg",
+   "kicker": "LOYERS À BRUXELLES",
+   "big": "Gel de l'indexation",
+   "sub": "logements PEB F et G"
+  },
+  {
+   "text": "Le gouvernement bruxellois l'a approuvé mercredi, en première lecture. Le gel s'appliquerait dès 2028.",
+   "bg": "img/ixelles_artnouveau.jpg",
+   "kicker": "CALENDRIER",
+   "big": "Dès 2028",
+   "sub": "approuvé en première lecture"
+  },
+  {
+   "text": "Et ce n'est pas tout : d'ici 2033, ces logements devront obligatoirement être rénovés.",
+   "bg": "img/bxl_grandplace.jpg",
+   "kicker": "DEUXIÈME ÉTAPE",
+   "items": [
+    {"label": "Gel de l'indexation", "value": "2028", "pct": 60},
+    {"label": "Rénovation obligatoire", "value": "2033", "pct": 100}
+   ]
+  },
+  {
+   "text": "Qui est concerné ? Près d'un tiers des plus de 600.000 logements bruxellois sont classés F ou G.",
+   "bg": "img/ixelles_artisans.jpg",
+   "kicker": "QUI EST CONCERNÉ",
+   "big": "32 %",
+   "sub": "des logements bruxellois en PEB F ou G"
+  },
+  {
+   "text": "Pour rénover, la Région met en avant ses prêts Reno-Boost à taux zéro, dès janvier 2027.",
+   "bg": "img/bxl_panorama.jpg",
+   "kicker": "LA SOLUTION",
+   "big": "Prêt à 0 %",
+   "sub": "Reno-Boost, dès janvier 2027"
+  },
+  {
+   "text": "Bonne mesure pour les locataires, ou coup dur pour les propriétaires ? Dis-le en commentaire et abonne-toi !",
+   "bg": "img/ixelles_artnouveau.jpg",
+   "cta": "Juste ou injuste ?"
+  }
+ ]
+}
