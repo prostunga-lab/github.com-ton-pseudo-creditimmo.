@@ -1,0 +1,53 @@
+{
+ "slug": "belgique-immobilier-luxe-top-100-694-millions-bruxelles-depasse-anvers",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+5%",
+ "source": "Source : La Libre, 18/12/2026, d'après l'analyse annuelle d'immodeluxe.com",
+ "scenes": [
+  {
+   "text": "693,8 millions d'euros : c'est le prix affiché des 100 biens les plus luxueux de Belgique.",
+   "bg": "img/bxl_panorama.jpg",
+   "kicker": "IMMOBILIER DE LUXE",
+   "big": "693,8 M€",
+   "sub": "pour 100 biens de prestige"
+  },
+  {
+   "text": "Un an plus tôt, c'était 663,8 millions. Le luxe ne connaît pas la crise : plus 4,5 %.",
+   "bg": "img/ixelles_artnouveau.jpg",
+   "kicker": "EN UN AN",
+   "items": [
+    {"label": "Il y a un an", "value": "663,8 M€", "pct": 96},
+    {"label": "Aujourd'hui", "value": "693,8 M€", "pct": 100},
+    {"label": "Hausse", "value": "+4,5 %", "pct": 45}
+   ]
+  },
+  {
+   "text": "En moyenne, un de ces biens est affiché à 6,94 millions d'euros. Le prix médian : 6,45 millions.",
+   "bg": "img/bxl_grandplace.jpg",
+   "kicker": "PRIX D'UN BIEN",
+   "items": [
+    {"label": "Prix moyen affiché", "value": "6,94 M€", "pct": 100},
+    {"label": "Prix médian", "value": "6,45 M€", "pct": 93}
+   ]
+  },
+  {
+   "text": "Knokke reste la championne du luxe. Mais cette année, Bruxelles passe devant Anvers.",
+   "bg": "img/antwerpen.jpg",
+   "kicker": "LE CLASSEMENT",
+   "big": "Bruxelles devant Anvers",
+   "sub": "Knokke reste numéro 1"
+  },
+  {
+   "text": "Attention : ce sont des prix demandés, sélectionnés par la plateforme immodeluxe.com, pas des prix de vente.",
+   "bg": "img/ixelles_artisans.jpg",
+   "kicker": "À SAVOIR",
+   "big": "Prix affichés",
+   "sub": "et non prix de vente"
+  },
+  {
+   "text": "Et toi, tu mettrais 7 millions dans une maison ? Dis-le en commentaire et abonne-toi !",
+   "bg": "img/bxl_panorama.jpg",
+   "cta": "7 millions, ça vaut le coup ?"
+  }
+ ]
+}
