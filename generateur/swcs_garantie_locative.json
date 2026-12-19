@@ -1,0 +1,78 @@
+{
+ "slug": "wallonie-garantie-locative-pret-0-pourcent-swcs-36-mois",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+5%",
+ "source": "Source : swcs.be, « Louer un bien » et conditions spécifiques, consulté le 19/12/2026",
+ "scenes": [
+  {
+   "text": "Pas 1.600 € de côté pour ta garantie locative ? En Wallonie, on te les prête à 0 %.",
+   "bg": "img/wallonie.jpg",
+   "kicker": "AIDE AU LOGEMENT EN WALLONIE",
+   "big": "Prêt à 0 %",
+   "sub": "pour ta garantie locative"
+  },
+  {
+   "text": "Exemple : loyer de 800 €. La garantie, 2 mois de loyer, fait 1.600 €. Sur 36 mois, ça fait environ 45 € par mois.",
+   "bg": "img/wallonie.jpg",
+   "kicker": "EXEMPLE",
+   "items": [
+    {
+     "label": "Loyer mensuel",
+     "value": "800 €",
+     "pct": 50
+    },
+    {
+     "label": "Garantie (2 mois)",
+     "value": "1.600 €",
+     "pct": 100
+    },
+    {
+     "label": "Remboursement sur 36 mois",
+     "value": "≈ 45 €/mois",
+     "pct": 3
+    }
+   ]
+  },
+  {
+   "text": "C'est la SWCS, la Société wallonne du crédit social, qui prête, à 0 %. Et la demande se fait en ligne.",
+   "bg": "img/ixelles_artisans.jpg",
+   "kicker": "QUI PRÊTE ?",
+   "big": "TAEG 0 %",
+   "sub": "demande en ligne à la SWCS"
+  },
+  {
+   "text": "Conditions : revenus imposables de maximum 81.700 €, au moins 1.500 € net par mois, et ne pas être propriétaire.",
+   "bg": "img/wallonie.jpg",
+   "kicker": "CONDITIONS",
+   "items": [
+    {
+     "label": "Revenus imposables",
+     "value": "max 81.700 €",
+     "pct": 100
+    },
+    {
+     "label": "Rentrées nettes",
+     "value": "min 1.500 €/mois",
+     "pct": 40
+    },
+    {
+     "label": "Déjà propriétaire",
+     "value": "non",
+     "pct": 0
+    }
+   ]
+  },
+  {
+   "text": "Étudiant ? Ça marche aussi pour un kot, sur 24 mois maximum.",
+   "bg": "img/ixelles_artisans.jpg",
+   "kicker": "KOT ÉTUDIANT",
+   "big": "24 mois",
+   "sub": "plafond de revenus : 122.800 €"
+  },
+  {
+   "text": "Tu connaissais ce prêt ? Partage-le et abonne-toi !",
+   "bg": "img/wallonie.jpg",
+   "cta": "Tu connaissais ?"
+  }
+ ]
+}
