@@ -1,0 +1,53 @@
+{
+ "slug": "mazout-chauffage-moins-25-pourcent-821-euros-2000-litres-mais-plus-67-pourcent-sur-un-an",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+5%",
+ "source": "Source : L'Avenir, 19/12/2026, prix maximum officiels du mazout (commandes de 2.000 litres et plus)",
+ "scenes": [
+  {
+   "text": "821 € d'économie sur ta citerne de mazout. Le prix a chuté de 25 % en 52 jours.",
+   "bg": "img/wallonie.jpg",
+   "kicker": "MAZOUT DE CHAUFFAGE",
+   "big": "-821 €",
+   "sub": "sur 2.000 litres depuis fin octobre"
+  },
+  {
+   "text": "Le 28 octobre, le litre coûtait 1,61 €. Le 19 décembre, il est tombé à 1,20 € pour une commande d'au moins 2.000 litres.",
+   "bg": "img/ixelles_artisans.jpg",
+   "kicker": "PRIX MAXIMUM PAR LITRE",
+   "items": [
+    {"label": "28 octobre 2026", "value": "1,61 €", "pct": 100},
+    {"label": "19 décembre 2026", "value": "1,20 €", "pct": 75}
+   ]
+  },
+  {
+   "text": "Mais attention : il y a un an, le litre était à 0,72 €. Ton mazout coûte donc encore 67 % plus cher.",
+   "bg": "img/bxl_panorama.jpg",
+   "kicker": "SUR UN AN",
+   "items": [
+    {"label": "Décembre 2025", "value": "0,72 €", "pct": 45},
+    {"label": "Décembre 2026", "value": "1,20 €", "pct": 75},
+    {"label": "Hausse", "value": "+67 %", "pct": 67}
+   ]
+  },
+  {
+   "text": "Sur 2.000 litres, ça fait encore environ 960 € de plus qu'il y a un an.",
+   "bg": "img/ixelles_artnouveau.jpg",
+   "kicker": "TA FACTURE",
+   "big": "+960 €",
+   "sub": "sur 2.000 litres, par rapport à 2025"
+  },
+  {
+   "text": "En 2026, le prix a même dépassé 1,60 € deux fois : en avril, puis fin octobre.",
+   "bg": "img/antwerpen.jpg",
+   "kicker": "UNE ANNÉE FOLLE",
+   "big": "2 pics à 1,60 €",
+   "sub": "avril et octobre 2026"
+  },
+  {
+   "text": "Tu remplis ta citerne maintenant, ou tu attends encore ? Dis-le en commentaire et abonne-toi !",
+   "bg": "img/wallonie.jpg",
+   "cta": "Tu commandes maintenant ?"
+  }
+ ]
+}
