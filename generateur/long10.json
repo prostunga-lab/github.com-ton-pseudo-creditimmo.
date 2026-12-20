@@ -1,0 +1,242 @@
+{
+  "slug": "immo-belge-7-chiffres-semaine-2026-12-20",
+  "format": "long",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+3%",
+  "source": "Sources : BCE, Statbel, La Libre/Immotheker, Belga/La DH, cabinet Ans Persoons, BX1, citydev.brussels, swcs.be, L'Avenir, immodeluxe.com (décembre 2026)",
+  "credits": "Photos : Julian Lupyan (CC0) ; Celuici (CC BY-SA 4.0) ; Jean-Pol Grandmont (CC BY 2.5) ; Fred Romero (CC BY 2.0) ; TheGoodEndedHappily (CC BY 4.0) ; Stratoswift (CC BY 4.0) ; Mélioratif (CC BY-SA 4.0) – Wikimedia Commons",
+  "scenes": [
+    {
+      "text": "Un prêt à 0 % jusqu'à 60.000 €, une hausse des taux, des loyers bloqués pour un tiers des logements bruxellois… Cette semaine, l'immobilier belge a beaucoup bougé. Voici les 7 chiffres à retenir, et le numéro 1 concerne tous les propriétaires bailleurs à Bruxelles.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "IMMO BELGE · LA SEMAINE",
+      "big": "7 chiffres",
+      "sub": "à connaître avant d'acheter, de rénover ou de louer"
+    },
+    {
+      "text": "On commence par le numéro 7, avec le haut de gamme.",
+      "bg": "img/antwerpen.jpg",
+      "chapter": "N°7",
+      "title": "693,8 millions € pour 100 biens de luxe"
+    },
+    {
+      "text": "Selon l'analyse annuelle d'immodeluxe.com, reprise par La Libre, les 100 biens les plus luxueux de Belgique sont affichés à 693,8 millions d'euros au total. Un an plus tôt : 663,8 millions. Plus 4,5 %.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "TOP 100 DU LUXE",
+      "items": [
+        {
+          "label": "2025",
+          "value": "663,8 M€",
+          "pct": 96
+        },
+        {
+          "label": "2026",
+          "value": "693,8 M€",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "Knokke reste en tête, et Bruxelles passe devant Anvers. Attention : ce sont des prix demandés, pas des prix de vente.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "PRIX MOYEN AFFICHÉ",
+      "big": "6,94 M€",
+      "sub": "prix demandés, pas prix de vente"
+    },
+    {
+      "text": "Numéro 6, direction la Wallonie, pour les locataires.",
+      "bg": "img/wallonie.jpg",
+      "chapter": "N°6",
+      "title": "Ta garantie locative prêtée à 0 %"
+    },
+    {
+      "text": "La SWCS, la Société wallonne du crédit social, prête le montant de ta garantie locative à 0 %, jusqu'à deux mois de loyer. Pour un loyer de 800 €, ça fait 1.600 €, remboursés en 36 mois maximum : environ 45 € par mois.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "WALLONIE · SWCS",
+      "big": "1.600 € à 0 %",
+      "sub": "pour un loyer de 800 €"
+    },
+    {
+      "text": "Conditions : revenus imposables de maximum 81.700 €, au moins 1.500 € net par mois, et ne pas être propriétaire. Ça marche aussi pour un kot, sur 24 mois maximum.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "LES CONDITIONS",
+      "items": [
+        {
+          "label": "Revenus imposables max",
+          "value": "81.700 €",
+          "pct": 100
+        },
+        {
+          "label": "Revenu net minimum / mois",
+          "value": "1.500 €",
+          "pct": 18
+        }
+      ]
+    },
+    {
+      "text": "Numéro 5 : une bonne nouvelle pour ceux qui se chauffent au mazout.",
+      "bg": "img/wallonie.jpg",
+      "chapter": "N°5",
+      "title": "Mazout : -25 % depuis fin octobre"
+    },
+    {
+      "text": "Selon L'Avenir, le prix maximum officiel est passé d'environ 1,61 € le litre le 28 octobre, à environ 1,20 € ce 19 décembre, pour une commande d'au moins 2.000 litres. Moins 25 %, soit 821 € d'économie sur 2.000 litres.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "PRIX MAXIMUM PAR LITRE",
+      "items": [
+        {
+          "label": "28 octobre",
+          "value": "1,61 €",
+          "pct": 100
+        },
+        {
+          "label": "19 décembre",
+          "value": "1,20 €",
+          "pct": 74
+        }
+      ]
+    },
+    {
+      "text": "Mais un an plus tôt, le litre était à environ 0,72 €. Selon notre calcul, le mazout coûte donc encore 67 % plus cher qu'il y a un an.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "SUR UN AN",
+      "big": "+67 %",
+      "sub": "par rapport à décembre 2025"
+    },
+    {
+      "text": "Numéro 4 : une nouvelle façon d'acheter à Bruxelles.",
+      "bg": "img/bxl_panorama.jpg",
+      "chapter": "N°4",
+      "title": "Acheter en ne payant que 70 % du prix"
+    },
+    {
+      "text": "Avec la formule d'indivision de citydev, tu achètes 70 % du logement, et citydev garde les 30 % restants. Exemple : un logement à 300.000 €, tu paies 210.000 €.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "CITYDEV · INDIVISION",
+      "items": [
+        {
+          "label": "Ta part",
+          "value": "210.000 €",
+          "pct": 70
+        },
+        {
+          "label": "Prix du logement",
+          "value": "300.000 €",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "Tu as l'usage exclusif du logement, mais tu paies tous les frais : précompte, charges et entretien. Après 10 ans, tu peux racheter la part de citydev, au prix du marché.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "LE DÉTAIL QUI COMPTE",
+      "big": "Après 10 ans",
+      "sub": "rachat possible, au prix du marché"
+    },
+    {
+      "text": "Numéro 3 : ton crédit hypothécaire.",
+      "bg": "img/gent.jpg",
+      "chapter": "N°3",
+      "title": "La BCE relève son taux à 2,75 %"
+    },
+    {
+      "text": "Ce jeudi, la BCE a relevé ses taux pour la troisième fois cette année : juin, septembre et décembre. Le taux de dépôt atteint 2,75 %. En cause : l'inflation, qui atteint 5,09 % en Belgique en novembre.",
+      "bg": "img/gent.jpg",
+      "kicker": "BCE · TAUX DE DÉPÔT",
+      "big": "2,75 %",
+      "sub": "troisième hausse de l'année"
+    },
+    {
+      "text": "Et selon le baromètre Immotheker, pour 250.000 € sur 25 ans, le taux atteint 4,48 % : 77 € de plus par mois qu'il y a un an. Taux fixe ? Rien ne change pour toi. Taux variable ? Ta mensualité peut monter à la prochaine révision.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "250.000 € SUR 25 ANS",
+      "big": "+77 €",
+      "sub": "par mois en un an"
+    },
+    {
+      "text": "Numéro 2 : un nouveau prêt pour rénover à Bruxelles.",
+      "bg": "img/bxl_grandplace.jpg",
+      "chapter": "N°2",
+      "title": "Reno-Boost : 60.000 € à 0 %"
+    },
+    {
+      "text": "Dès janvier, le prêt Reno-Boost doit permettre d'emprunter jusqu'à 60.000 €, contre 25.000 € avant. À 0 % si le ménage gagne moins de 47.100 € par an, et à 2,5 % jusqu'à 76.407 €.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "BRUXELLES · RENO-BOOST",
+      "items": [
+        {
+          "label": "Avant",
+          "value": "25.000 €",
+          "pct": 42
+        },
+        {
+          "label": "Dès janvier",
+          "value": "60.000 €",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "Sans apport, et l'argent arrive dès le début des travaux. Les conditions précises seront publiées en janvier : vérifie-les avant de signer un devis.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "⚠️ À VÉRIFIER EN JANVIER",
+      "big": "0 % d'apport",
+      "sub": "l'argent dès le début des travaux"
+    },
+    {
+      "text": "Et le numéro 1 : les loyers bruxellois.",
+      "bg": "img/bxl_panorama.jpg",
+      "chapter": "N°1",
+      "title": "PEB F ou G : loyer gelé dès 2028"
+    },
+    {
+      "text": "D'abord, le contexte : l'indice santé a pris 4,70 % en un an. Un loyer de 900 € peut donc passer à environ 942 € à l'indexation, si le propriétaire le demande par écrit.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "INDICE SANTÉ · NOVEMBRE",
+      "big": "+4,70 %",
+      "sub": "900 € → environ 942 €"
+    },
+    {
+      "text": "Mais à Bruxelles, le gouvernement a approuvé en première lecture un gel de l'indexation pour les logements classés PEB F ou G, dès 2028. Et d'ici 2033, ces logements devraient obligatoirement être rénovés.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BRUXELLES · PREMIÈRE LECTURE",
+      "items": [
+        {
+          "label": "Gel de l'indexation",
+          "value": "2028",
+          "pct": 60
+        },
+        {
+          "label": "Rénovation obligatoire",
+          "value": "2033",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "Qui est concerné ? Près d'un tiers des plus de 600.000 logements bruxellois. Si tu es bailleur, c'est le moment de regarder ton certificat PEB.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "LOGEMENTS CONCERNÉS",
+      "big": "32 %",
+      "sub": "des logements bruxellois classés F ou G"
+    },
+    {
+      "text": "Avant de partir, un point important.",
+      "bg": "img/bxl_grandplace.jpg",
+      "chapter": "À SAVOIR",
+      "title": "Ce qui n'est pas encore voté"
+    },
+    {
+      "text": "Le gel des loyers bruxellois n'est approuvé qu'en première lecture : le texte peut encore changer avant le vote. Et sans gouvernement fédéral de plein exercice, les mesures fédérales non votées restent incertaines.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "⚠️ PAS ENCORE DÉFINITIF",
+      "big": "PROJET",
+      "sub": "le texte peut encore changer"
+    },
+    {
+      "text": "Lequel de ces 7 chiffres te concerne le plus ? Dis-le en commentaire, partage la vidéo avec quelqu'un qui achète, loue ou rénove, et abonne-toi pour suivre l'actu immo belge chaque jour.",
+      "bg": "img/bxl_panorama.jpg",
+      "cta": "Quel chiffre te concerne ?"
+    }
+  ]
+}
