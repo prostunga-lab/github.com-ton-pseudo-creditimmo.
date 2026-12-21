@@ -1,0 +1,63 @@
+{
+  "slug": "wallonie-loyer-social-peb-1er-janvier-2027-plafond-20-a-26-pourcent-revenus",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : Société wallonne du Logement, FAQ « Réforme du calcul des loyers sociaux » (circulaire 08/2026)",
+  "scenes": [
+    {
+      "text": "Locataire social en Wallonie ? Dès le 1er janvier, le PEB de ton logement compte dans ton loyer.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "WALLONIE · 1ER JANVIER 2027",
+      "big": "PEB = LOYER",
+      "sub": "la réforme du « loyer chaud »"
+    },
+    {
+      "text": "Aujourd'hui, ton loyer est plafonné à 20 % des revenus du ménage. Demain, ce plafond dépendra du PEB.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "LE PLAFOND LIÉ AUX REVENUS",
+      "big": "20 %",
+      "sub": "des revenus, jusqu'au 31 décembre 2026"
+    },
+    {
+      "text": "Classe G, ou pas de certificat valide ? Il reste à 20 %. Classe A ? 22 % en 2027, puis 26 % à terme.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "PLAFOND SELON LE PEB",
+      "items": [
+        {
+          "label": "G ou sans certificat",
+          "value": "20 %",
+          "pct": 77
+        },
+        {
+          "label": "A, en 2027",
+          "value": "22 %",
+          "pct": 85
+        },
+        {
+          "label": "A, à terme",
+          "value": "26 %",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "Attention : c'est un plafond, pas une hausse automatique. La valeur du logement compte aussi.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "⚠️ PAS AUTOMATIQUE",
+      "big": "PLAFOND",
+      "sub": "pas une hausse automatique"
+    },
+    {
+      "text": "Loyer qui te semble faux ? Réclame auprès de ta société de logement, puis fais un recours à la SWL.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "LOYER MAL CALCULÉ ?",
+      "big": "CONTESTE",
+      "sub": "réclamation, puis recours à la SWL"
+    },
+    {
+      "text": "Ton logement social est-il bien isolé ? Dis-le en commentaire et abonne-toi !",
+      "bg": "img/wallonie.jpg",
+      "cta": "Ton logement est-il bien isolé ?"
+    }
+  ]
+}
