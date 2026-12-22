@@ -1,0 +1,53 @@
+{
+  "slug": "bruxelles-allocation-loyer-190-euros-par-mois-pendant-5-ans-liste-attente-logement-social",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : be.brussels, « Allocation loyer », consulté le 22/12/2026",
+  "scenes": [
+    {
+      "text": "190 € par mois pour payer ton loyer à Bruxelles, pendant 5 ans. Voici qui y a droit.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BRUXELLES · ALLOCATION LOYER",
+      "big": "190,46 €",
+      "sub": "par mois, pendant 5 ans"
+    },
+    {
+      "text": "C'est l'allocation loyer de la Région. Elle t'aide à payer ton loyer privé pendant que tu attends un logement social.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "LE PRINCIPE",
+      "big": "LOYER PRIVÉ",
+      "sub": "en attendant un logement social"
+    },
+    {
+      "text": "Famille monoparentale ? Plus 47,62 € par enfant. Avec deux enfants, ça fait 285,70 € par mois.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "EXEMPLE · 2 ENFANTS",
+      "items": [
+        {"label": "Montant de base", "value": "190,46 €", "pct": 67},
+        {"label": "Avec 2 enfants", "value": "285,70 €", "pct": 100}
+      ]
+    },
+    {
+      "text": "Les conditions : être inscrit sur la liste d'attente d'une SISP, avoir assez de titres de priorité, et des revenus annuels de 16.408 € maximum si tu vis seul.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "LES CONDITIONS",
+      "items": [
+        {"label": "Isolé", "value": "16.408 €", "pct": 56},
+        {"label": "Ménage", "value": "22.175 €", "pct": 76},
+        {"label": "Monoparental", "value": "29.237 €", "pct": 100}
+      ]
+    },
+    {
+      "text": "La demande se fait en ligne, sur IRISbox. La décision arrive en 30 jours.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "COMMENT FAIRE ?",
+      "big": "30 JOURS",
+      "sub": "pour la décision"
+    },
+    {
+      "text": "Tu connaissais cette aide ? Partage-la et abonne-toi !",
+      "bg": "img/bxl_grandplace.jpg",
+      "cta": "Tu connaissais cette aide ?"
+    }
+  ]
+}
