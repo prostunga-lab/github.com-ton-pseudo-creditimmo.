@@ -1,0 +1,88 @@
+{
+  "slug": "prix-immobilier-belgique-3e-trimestre-2026-statbel-maison-4-facades-415000-euros-plus-25000",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : Statbel, prix de l'immobilier – 3e trimestre 2026 (22/12/2026), et Belga via L'Avenir",
+  "scenes": [
+    {
+      "text": "25.000 € de plus en un an : c'est la hausse du prix médian d'une maison 4 façades en Belgique.",
+      "bg": "img/gent.jpg",
+      "kicker": "STATBEL · 3E TRIMESTRE 2026",
+      "big": "+25.000 €",
+      "sub": "pour une maison 4 façades, en un an"
+    },
+    {
+      "text": "Selon Statbel, une 4 façades coûte 415.000 €. Une 2 ou 3 façades, 295.000 €. Un appartement, 264.000 €.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "PRIX MÉDIANS · BELGIQUE",
+      "items": [
+        {
+          "label": "4 façades (+6,4 %)",
+          "value": "415.000 €",
+          "pct": 100
+        },
+        {
+          "label": "2-3 façades (+5,6 %)",
+          "value": "295.000 €",
+          "pct": 71
+        },
+        {
+          "label": "Appartement (+3,5 %)",
+          "value": "264.000 €",
+          "pct": 64
+        }
+      ]
+    },
+    {
+      "text": "Maison 2 ou 3 façades : 209.000 € en Wallonie, 333.000 € en Flandre, 530.000 € à Bruxelles.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "MAISONS 2-3 FAÇADES",
+      "items": [
+        {
+          "label": "Wallonie (+6,6 %)",
+          "value": "209.000 €",
+          "pct": 39
+        },
+        {
+          "label": "Flandre (+5 %)",
+          "value": "333.000 €",
+          "pct": 63
+        },
+        {
+          "label": "Bruxelles (+1 %)",
+          "value": "530.000 €",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "À Bruxelles, une 4 façades coûte 1,1 million d'euros, en baisse de 1,1 %.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BRUXELLES · 4 FAÇADES",
+      "big": "1,1 MILLION €",
+      "sub": "-1,1 % en un an"
+    },
+    {
+      "text": "La plus chère ? Laethem-Saint-Martin, à 1.439.000 €. La moins chère ? Chimay, à 75.000 €.",
+      "bg": "img/gent.jpg",
+      "kicker": "PRIX MÉDIAN DES MAISONS",
+      "items": [
+        {
+          "label": "Laethem-Saint-Martin",
+          "value": "1.439.000 €",
+          "pct": 100
+        },
+        {
+          "label": "Chimay",
+          "value": "75.000 €",
+          "pct": 5
+        }
+      ]
+    },
+    {
+      "text": "Et chez toi, les prix montent aussi ? Dis-le en commentaire et abonne-toi !",
+      "bg": "img/bxl_grandplace.jpg",
+      "cta": "Les prix montent chez toi ?"
+    }
+  ]
+}
