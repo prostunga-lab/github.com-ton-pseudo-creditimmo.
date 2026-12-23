@@ -1,0 +1,78 @@
+{
+  "slug": "wallonie-allocation-attente-logement-125-euros-par-mois-logement-social-18-mois",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : wallonie.be, « Obtenir une allocation d'attente logement », consulté le 23/12/2026",
+  "scenes": [
+    {
+      "text": "Tu attends un logement social en Wallonie depuis plus de 18 mois ? Tu as peut-être droit à 125 € par mois.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "WALLONIE · LOCATAIRES",
+      "big": "125 €",
+      "sub": "par mois, en attendant un logement social"
+    },
+    {
+      "text": "C'est l'allocation d'attente logement. Elle t'aide à payer le loyer de ton logement privé pendant que tu attends.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "LE PRINCIPE",
+      "big": "LOYER PRIVÉ",
+      "sub": "en attendant un logement social"
+    },
+    {
+      "text": "125 € par mois, plus 20 € par enfant à charge ou par personne handicapée, avec un maximum de 185 € par mois.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "LES MONTANTS",
+      "items": [
+        {
+          "label": "Montant de base",
+          "value": "125 €",
+          "pct": 68
+        },
+        {
+          "label": "+ par enfant",
+          "value": "20 €",
+          "pct": 11
+        },
+        {
+          "label": "Maximum",
+          "value": "185 €",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "Revenus maximum pour 2026 : 18.300 € si tu vis seul, 24.900 € pour des cohabitants, plus 3.400 € par enfant.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "REVENUS MAXIMUM",
+      "items": [
+        {
+          "label": "Isolé",
+          "value": "18.300 €",
+          "pct": 73
+        },
+        {
+          "label": "Cohabitants",
+          "value": "24.900 €",
+          "pct": 100
+        },
+        {
+          "label": "+ par enfant",
+          "value": "3.400 €",
+          "pct": 14
+        }
+      ]
+    },
+    {
+      "text": "La demande se fait quand tu renouvelles ta candidature : le formulaire est joint au courrier de ta société de logement.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "COMMENT FAIRE ?",
+      "big": "DEMANDE",
+      "sub": "formulaire joint au courrier de renouvellement"
+    },
+    {
+      "text": "Tu connaissais cette aide ? Partage-la et abonne-toi !",
+      "bg": "img/wallonie.jpg",
+      "cta": "Tu connaissais cette aide ?"
+    }
+  ]
+}
