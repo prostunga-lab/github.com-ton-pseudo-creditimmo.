@@ -1,0 +1,83 @@
+{
+  "slug": "wallonie-adel-400-euros-demenagement-100-euros-loyer-par-mois",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : SPW Logement, brochure « L'allocation de déménagement et de loyer »",
+  "scenes": [
+    {
+      "text": "En Wallonie : 400 € pour déménager, et jusqu'à 100 € par mois pour ton loyer.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "WALLONIE · ADeL",
+      "big": "400 €",
+      "sub": "+ jusqu'à 100 € par mois de loyer"
+    },
+    {
+      "text": "C'est l'ADeL. Elle est pour toi si tu quittes un logement reconnu inhabitable ou surpeuplé, si tu étais sans-abri, ou s'il te faut un logement adapté à un handicap.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "POUR QUI ?",
+      "big": "ADeL",
+      "sub": "allocation de déménagement et de loyer"
+    },
+    {
+      "text": "Déménagement : 400 €, plus 80 € par enfant à charge. Loyer : la hausse par rapport à ton ancien loyer, jusqu'à 100 € par mois, plus 20 € par enfant.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "LES MONTANTS",
+      "items": [
+        {
+          "label": "Déménagement",
+          "value": "400 €",
+          "pct": 100
+        },
+        {
+          "label": "+ par enfant",
+          "value": "80 €",
+          "pct": 20
+        },
+        {
+          "label": "Loyer (max/mois)",
+          "value": "100 €",
+          "pct": 25
+        },
+        {
+          "label": "+ par enfant",
+          "value": "20 €",
+          "pct": 5
+        }
+      ]
+    },
+    {
+      "text": "L'aide au loyer dure 2 ans, renouvelable. Revenus maximum : 18.300 € seul, 24.900 € pour un ménage, plus 3.400 € par enfant.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "REVENUS MAXIMUM",
+      "items": [
+        {
+          "label": "Isolé",
+          "value": "18.300 €",
+          "pct": 73
+        },
+        {
+          "label": "Cohabitants",
+          "value": "24.900 €",
+          "pct": 100
+        },
+        {
+          "label": "+ par enfant",
+          "value": "3.400 €",
+          "pct": 14
+        }
+      ]
+    },
+    {
+      "text": "Attention : envoie ta demande au SPW Logement dans les 6 mois après ton déménagement.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "NE TARDE PAS",
+      "big": "6 MOIS",
+      "sub": "pour introduire ta demande"
+    },
+    {
+      "text": "Tu connaissais l'ADeL ? Partage-la et abonne-toi !",
+      "bg": "img/wallonie.jpg",
+      "cta": "Tu connaissais l'ADeL ?"
+    }
+  ]
+}
