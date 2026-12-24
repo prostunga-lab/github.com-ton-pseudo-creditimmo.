@@ -1,0 +1,73 @@
+{
+  "slug": "bruxelles-garantie-locative-fonds-du-logement-credit-0-pourcent-bru-gal",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : Fonds du Logement de Bruxelles, « Garantie locative », consulté le 24/12/2026",
+  "scenes": [
+    {
+      "text": "Tu loues à Bruxelles et tu n'as pas l'argent de la garantie locative ? Le Fonds du Logement peut te l'avancer, à 0 %.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BRUXELLES · LOCATAIRES",
+      "big": "0 %",
+      "sub": "pour payer ta garantie locative"
+    },
+    {
+      "text": "Et ce n'est pas réservé aux petits revenus : jusqu'à environ 74.000 € par an si tu vis seul, et 94.000 € pour un ménage.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "REVENUS MAXIMUM",
+      "items": [
+        {
+          "label": "Isolé",
+          "value": "73.884 €",
+          "pct": 79
+        },
+        {
+          "label": "Ménage",
+          "value": "94.034 €",
+          "pct": 100
+        },
+        {
+          "label": "+ par personne à charge",
+          "value": "5.000 €",
+          "pct": 5
+        }
+      ]
+    },
+    {
+      "text": "Deux formules. Un crédit à 0 %, remboursé en 24 mois maximum. Ou le fonds BRU-GAL : tu paies entre 13 et 39 € par mois, et tu récupères ces contributions à la fin.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "DEUX FORMULES",
+      "items": [
+        {
+          "label": "Crédit à 0 %",
+          "value": "24 mois max",
+          "pct": 100
+        },
+        {
+          "label": "BRU-GAL",
+          "value": "13 à 39 €/mois",
+          "pct": 60
+        }
+      ]
+    },
+    {
+      "text": "Les conditions : ne pas être propriétaire, un bail d'au moins 12 mois à Bruxelles, et pas de logement social.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "LES CONDITIONS",
+      "big": "12 MOIS",
+      "sub": "de bail minimum, à Bruxelles"
+    },
+    {
+      "text": "La garantie est versée sur un compte bloqué, jamais au propriétaire. Demande par e-mail, dès que tu as trouvé ton logement.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "COMMENT FAIRE ?",
+      "big": "COMPTE",
+      "sub": "bloqué, au nom du locataire"
+    },
+    {
+      "text": "Tu connaissais cette aide ? Partage-la et abonne-toi !",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "cta": "Tu connaissais cette aide ?"
+    }
+  ]
+}
