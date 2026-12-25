@@ -1,0 +1,63 @@
+{
+  "slug": "bruxelles-adar-952-euros-demenagement-190-euros-loyer-par-mois-relogement",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : be.brussels, « Allocation d'accompagnement au relogement », consulté le 25/12/2026",
+  "scenes": [
+    {
+      "text": "952 € pour déménager, puis jusqu'à 190 € par mois pour ton loyer. C'est une aide de la Région bruxelloise.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BRUXELLES · ADAR",
+      "big": "952,30 €",
+      "sub": "+ jusqu'à 190,46 € par mois"
+    },
+    {
+      "text": "On l'appelle ADAR. Elle aide les ménages qui ont dû quitter un logement interdit à la location, qui sortent du sans-abrisme, ou qui ont été victimes de violences.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "POUR QUI ?",
+      "big": "ADAR",
+      "sub": "allocation d'accompagnement au relogement"
+    },
+    {
+      "text": "Pour le déménagement : 952 €, plus 95 € par enfant. Pour le loyer : 190 € par mois, ou 143 € selon les revenus, pendant 3 ans maximum.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "LES MONTANTS",
+      "items": [
+        {
+          "label": "Déménagement",
+          "value": "952,30 €",
+          "pct": 100
+        },
+        {
+          "label": "+ par enfant",
+          "value": "95,23 €",
+          "pct": 10
+        },
+        {
+          "label": "Loyer (par mois)",
+          "value": "190,46 €",
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "text": "Les conditions : des revenus de 28.100 € par an maximum, être inscrit comme candidat locataire dans une SISP, et avoir déménagé il y a moins de 6 mois.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "LES CONDITIONS",
+      "big": "6 MOIS",
+      "sub": "après le déménagement pour demander"
+    },
+    {
+      "text": "Ton CPAS ou le service logement de ta commune peut t'aider à préparer le dossier.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BESOIN D'AIDE ?",
+      "big": "CPAS",
+      "sub": "ou service logement de ta commune"
+    },
+    {
+      "text": "Tu connaissais cette aide ? Partage-la et abonne-toi !",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "cta": "Tu connaissais cette aide ?"
+    }
+  ]
+}
