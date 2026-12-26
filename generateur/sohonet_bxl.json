@@ -1,0 +1,58 @@
+{
+  "slug": "bruxelles-250000-logements-a-renover-2033-42-pourcent-peb-f-g-loyers-plafonnes",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : SoHoNet, via BruxellesToday (25/12/2026)",
+  "scenes": [
+    {
+      "text": "250.000 logements à rénover à Bruxelles en 6 ans. Et les loyers pourraient suivre.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BRUXELLES · RÉNOVATION",
+      "big": "250.000",
+      "sub": "logements à rénover d'ici 2033"
+    },
+    {
+      "text": "Selon le réseau SoHoNet, 42 % des logements bruxellois ont encore un PEB F ou G, et le parc ne se rénove qu'à environ 1 % par an.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "LE PROBLÈME",
+      "items": [
+        {
+          "label": "Logements PEB F ou G",
+          "value": "42 %",
+          "pct": 100
+        },
+        {
+          "label": "Rythme de rénovation",
+          "value": "1 %/an",
+          "pct": 3
+        }
+      ]
+    },
+    {
+      "text": "Or 61 % des ménages bruxellois sont locataires : le coût des travaux pourrait finir dans le loyer.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "LES LOCATAIRES",
+      "big": "61 %",
+      "sub": "des ménages bruxellois sont locataires"
+    },
+    {
+      "text": "La piste de SoHoNet : des primes et des prêts à 0 % aux propriétaires, en échange d'un loyer plafonné pendant des décennies.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "LA PROPOSITION",
+      "big": "PLAFOND",
+      "sub": "de loyer, contre des aides"
+    },
+    {
+      "text": "La Région prévoit 66 millions d'euros par an de prêts à 0 % dès 2027. Indispensable, mais insuffisant, selon SoHoNet.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "DÈS 2027",
+      "big": "66 M€",
+      "sub": "par an de prêts à 0 %"
+    },
+    {
+      "text": "Loyer plafonné contre aides : bonne idée ? Dis-le en commentaire et abonne-toi !",
+      "bg": "img/ixelles_artisans.jpg",
+      "cta": "Bonne idée ou pas ?"
+    }
+  ]
+}
