@@ -1,0 +1,58 @@
+{
+  "slug": "wallonie-anciennes-primes-renovation-devis-signe-avant-13-fevrier-2025-demande-jusqu-30-septembre-2027",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : logement.wallonie.be (consulté le 27/12/2026)",
+  "scenes": [
+    {
+      "text": "Devis de rénovation signé au plus tard le 13 février 2025 en Wallonie ? Tu peux peut-être encore toucher les anciennes primes.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "WALLONIE · PRIMES",
+      "big": "DEVIS",
+      "sub": "signé au plus tard le 13/02/2025"
+    },
+    {
+      "text": "Après un avis du Conseil d'État, la Wallonie a assoupli son régime transitoire, par un arrêté du 24 septembre 2026.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "CE QUI CHANGE",
+      "big": "ARRÊTÉ",
+      "sub": "du Gouvernement wallon, 24/09/2026"
+    },
+    {
+      "text": "Il faut un devis signé ou un bon de commande daté au plus tard du 13 février 2025, ou une demande de maintien recevable.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "LA CONDITION",
+      "items": [
+        {
+          "label": "Devis signé ou commande",
+          "value": "≤ 13/02/2025",
+          "pct": 100
+        },
+        {
+          "label": "Ou maintien recevable",
+          "value": "OK",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "Tu as alors jusqu'au 30 septembre 2027 pour introduire ta demande, sans acompte exigé.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "DATE LIMITE",
+      "big": "30/09/2027",
+      "sub": "pour introduire ta demande"
+    },
+    {
+      "text": "Mais pour les primes chauffage et eau chaude, la facture de solde doit dater au plus tard du 31 décembre 2026 !",
+      "bg": "img/wallonie.jpg",
+      "kicker": "URGENT · CHAUFFAGE",
+      "big": "31/12/2026",
+      "sub": "facture de solde, au plus tard"
+    },
+    {
+      "text": "Tu as un vieux devis qui traîne ? Dis-le en commentaire et abonne-toi !",
+      "bg": "img/wallonie.jpg",
+      "cta": "Un vieux devis ?"
+    }
+  ]
+}
