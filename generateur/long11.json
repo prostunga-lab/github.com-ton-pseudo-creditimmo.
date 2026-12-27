@@ -1,0 +1,192 @@
+{
+  "slug": "immo-belge-7-chiffres-semaine-2026-12-27",
+  "format": "long",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+3%",
+  "source": "Sources : Statbel, logement.wallonie.be, SWL, be.brussels, fonds.brussels, SoHoNet/BruxellesToday (décembre 2026)",
+  "credits": "Photos : Julian Lupyan (CC0) ; Celuici (CC BY-SA 4.0) ; Jean-Pol Grandmont (CC BY 2.5) ; Fred Romero (CC BY 2.0) ; TheGoodEndedHappily (CC BY 4.0) ; Stratoswift (CC BY 4.0) ; Mélioratif (CC BY-SA 4.0) – Wikimedia Commons",
+  "scenes": [
+    {
+      "text": "Plus 25.000 € en un an pour une maison 4 façades, une date limite dans 4 jours pour certaines primes wallonnes, et des aides au loyer jusqu'à 190 € par mois… Voici les 7 chiffres immo belges de la semaine, et le numéro 1 concerne tous ceux qui veulent acheter.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "IMMO BELGE · LA SEMAINE",
+      "big": "7 chiffres",
+      "sub": "à connaître avant d'acheter, de rénover ou de louer"
+    },
+    {
+      "text": "On commence par le numéro 7, avec les locataires sociaux wallons.",
+      "bg": "img/wallonie.jpg",
+      "chapter": "N°7",
+      "title": "Loyer social : ton PEB va compter"
+    },
+    {
+      "text": "Jusqu'au 31 décembre, le loyer social wallon est plafonné à 20 % des revenus. Dès le 1er janvier 2027, ce plafond dépendra de la classe PEB du logement : 20 % pour un G, 21 % pour un F, et pour un PEB A ou mieux, 22 % en 2027, puis jusqu'à 26 %.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "PLAFOND DU LOYER SOCIAL",
+      "items": [
+        {"label": "PEB G ou sans certificat", "value": "20 %", "pct": 77},
+        {"label": "PEB F", "value": "21 %", "pct": 81},
+        {"label": "PEB A ou mieux (à terme)", "value": "26 %", "pct": 100}
+      ]
+    },
+    {
+      "text": "C'est un plafond maximal, pas une hausse automatique. En cas de désaccord, tu peux réclamer auprès de ta société de logement.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "À RETENIR",
+      "big": "PLAFOND",
+      "sub": "pas une hausse automatique"
+    },
+    {
+      "text": "Numéro 6 : à Bruxelles, la garantie locative sans avancer l'argent.",
+      "bg": "img/bxl_panorama.jpg",
+      "chapter": "N°6",
+      "title": "Garantie locative : crédit à 0 %"
+    },
+    {
+      "text": "Le Fonds du Logement bruxellois prête ta garantie locative à 0 %, remboursable sur 24 mois maximum. Plafond de revenus : 73.884 € pour un isolé ou une famille monoparentale, 94.034 € pour les autres ménages, plus 5.000 € par personne à charge.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BRUXELLES · FONDS DU LOGEMENT",
+      "items": [
+        {"label": "Isolé ou monoparental", "value": "73.884 €", "pct": 79},
+        {"label": "Autre ménage", "value": "94.034 €", "pct": 100}
+      ]
+    },
+    {
+      "text": "Autre option, BRU-GAL : tu verses entre 13 et 39 € par mois, remboursés à la fin du bail. Il faut un bail d'au moins 12 mois à Bruxelles, et ne pas être propriétaire.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "BRU-GAL",
+      "big": "13 à 39 €",
+      "sub": "par mois, remboursés à la fin"
+    },
+    {
+      "text": "Numéro 5 : en Wallonie, une aide quand tu quittes un logement inadapté.",
+      "bg": "img/wallonie.jpg",
+      "chapter": "N°5",
+      "title": "ADeL : 400 € pour déménager"
+    },
+    {
+      "text": "L'allocation de déménagement et de loyer, l'ADeL, donne 400 € pour déménager, plus 80 € par enfant. Puis jusqu'à 100 € par mois pour le loyer, plus 20 € par enfant, pendant 2 ans renouvelables.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "WALLONIE · ADeL",
+      "items": [
+        {"label": "Déménagement", "value": "400 €", "pct": 100},
+        {"label": "Loyer, par mois", "value": "100 €", "pct": 25}
+      ]
+    },
+    {
+      "text": "Plafonds de revenus : 18.300 € pour un isolé, 24.900 € pour un ménage, plus 3.400 € par enfant. Et la demande doit être faite dans les 6 mois.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "LES CONDITIONS",
+      "big": "6 MOIS",
+      "sub": "pour introduire ta demande"
+    },
+    {
+      "text": "Numéro 4 : Bruxelles aide aussi les locataires en attente d'un logement social.",
+      "bg": "img/bxl_grandplace.jpg",
+      "chapter": "N°4",
+      "title": "190 € par mois pendant 5 ans"
+    },
+    {
+      "text": "L'allocation loyer bruxelloise verse 190,46 € par mois, pendant 5 ans, renouvelable une fois. Pour une famille monoparentale, on ajoute 47,62 € par enfant : avec 2 enfants, ça fait 285,70 € par mois.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "BRUXELLES · ALLOCATION LOYER",
+      "items": [
+        {"label": "Montant de base", "value": "190,46 €", "pct": 67},
+        {"label": "Monoparental, 2 enfants", "value": "285,70 €", "pct": 100}
+      ]
+    },
+    {
+      "text": "Conditions : être inscrit sur la liste d'attente d'une SISP, avoir assez de titres de priorité, des revenus modestes, et louer un logement privé.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "LES CONDITIONS",
+      "big": "SISP",
+      "sub": "inscription sur la liste d'attente"
+    },
+    {
+      "text": "Numéro 3 : le grand chantier bruxellois.",
+      "bg": "img/bxl_panorama.jpg",
+      "chapter": "N°3",
+      "title": "250.000 logements à rénover"
+    },
+    {
+      "text": "Selon le réseau SoHoNet, 42 % des logements bruxellois ont encore un PEB F ou G, soit près de 250.000 logements à rénover d'ici 2033. Mais le parc ne se rénove qu'à environ 1 % par an.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BRUXELLES · RÉNOVATION",
+      "items": [
+        {"label": "Logements PEB F ou G", "value": "42 %", "pct": 100},
+        {"label": "Rythme de rénovation", "value": "1 %/an", "pct": 3}
+      ]
+    },
+    {
+      "text": "Sa proposition : des primes et des prêts à 0 % pour les propriétaires, en échange d'un loyer plafonné. La Région prévoit 66 millions d'euros par an de prêts à 0 % dès 2027. Insuffisant, selon SoHoNet.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "DÈS 2027",
+      "big": "66 M€",
+      "sub": "par an de prêts à 0 %"
+    },
+    {
+      "text": "Numéro 2 : attention à une date limite toute proche en Wallonie.",
+      "bg": "img/wallonie.jpg",
+      "chapter": "N°2",
+      "title": "Anciennes primes : encore possible"
+    },
+    {
+      "text": "Tu as signé un devis de rénovation au plus tard le 13 février 2025 ? Grâce au nouveau régime transitoire, tu peux encore demander les anciennes primes wallonnes, jusqu'au 30 septembre 2027, sans acompte exigé.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "WALLONIE · RÉGIME TRANSITOIRE",
+      "big": "30/09/2027",
+      "sub": "pour introduire ta demande"
+    },
+    {
+      "text": "Mais pour les primes chauffage et eau chaude, la facture de solde doit dater au plus tard du 31 décembre 2026. C'est dans 4 jours !",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "⚠️ URGENT · CHAUFFAGE",
+      "big": "31/12/2026",
+      "sub": "facture de solde, au plus tard"
+    },
+    {
+      "text": "Et le numéro 1 : les prix de l'immobilier.",
+      "bg": "img/gent.jpg",
+      "chapter": "N°1",
+      "title": "Maison 4 façades : 415.000 €"
+    },
+    {
+      "text": "Selon Statbel, au troisième trimestre 2026, le prix médian d'une maison 4 façades en Belgique atteint 415.000 € : plus 25.000 € en un an, soit plus 6,4 %. Les maisons 2 ou 3 façades sont à 295.000 €, et les appartements à 264.000 €.",
+      "bg": "img/gent.jpg",
+      "kicker": "STATBEL · 3E TRIMESTRE 2026",
+      "items": [
+        {"label": "Maison 4 façades", "value": "415.000 €", "pct": 100},
+        {"label": "Maison 2-3 façades", "value": "295.000 €", "pct": 71},
+        {"label": "Appartement", "value": "264.000 €", "pct": 64}
+      ]
+    },
+    {
+      "text": "Par région, pour une maison 2 ou 3 façades : 209.000 € en Wallonie, 333.000 € en Flandre, et 530.000 € à Bruxelles.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "MAISONS 2-3 FAÇADES · PAR RÉGION",
+      "items": [
+        {"label": "Wallonie", "value": "209.000 €", "pct": 39},
+        {"label": "Flandre", "value": "333.000 €", "pct": 63},
+        {"label": "Bruxelles", "value": "530.000 €", "pct": 100}
+      ]
+    },
+    {
+      "text": "Avant de partir, un point important.",
+      "bg": "img/bxl_grandplace.jpg",
+      "chapter": "À SAVOIR",
+      "title": "Vérifie toujours les conditions"
+    },
+    {
+      "text": "Les montants et conditions des aides changent souvent. Vérifie-les toujours sur le site officiel de ta Région avant de signer quoi que ce soit. Tous les liens sont dans la description.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "⚠️ À VÉRIFIER",
+      "big": "SOURCES",
+      "sub": "les liens officiels en description"
+    },
+    {
+      "text": "Lequel de ces 7 chiffres te concerne le plus ? Dis-le en commentaire, partage la vidéo avec quelqu'un qui achète, loue ou rénove, et abonne-toi pour suivre l'actu immo belge chaque jour.",
+      "bg": "img/bxl_panorama.jpg",
+      "cta": "Quel chiffre te concerne ?"
+    }
+  ]
+}
