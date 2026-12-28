@@ -1,0 +1,68 @@
+{
+  "slug": "wallonie-prime-acquisition-745-euros-0-pourcent-droits-enregistrement-logement-secteur-public",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : logement.wallonie.be (consulté le 28/12/2026)",
+  "scenes": [
+    {
+      "text": "0 % de droits d'enregistrement et 745 € offerts : en Wallonie, c'est possible en achetant au secteur public.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "WALLONIE · ACHAT",
+      "big": "0 %",
+      "sub": "de droits d'enregistrement"
+    },
+    {
+      "text": "C'est la prime à l'acquisition : 745 € pour un logement vendu par exemple par une société de logement social, une commune ou un CPAS.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "PRIME À L'ACQUISITION",
+      "big": "745 €",
+      "sub": "logement acheté au secteur public"
+    },
+    {
+      "text": "Bonus : les droits d'enregistrement tombent à 0 %. Sur 200.000 €, environ 6.000 € d'économie, selon notre calcul.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "EXEMPLE · 200.000 €",
+      "items": [
+        {
+          "label": "Droits à 3 %",
+          "value": "6.000 €",
+          "pct": 100
+        },
+        {
+          "label": "Avec la prime",
+          "value": "0 €",
+          "pct": 1
+        }
+      ]
+    },
+    {
+      "text": "Revenus maximum : 74.900 € pour un isolé, 91.400 € pour un couple, moins 3.400 € par enfant à charge.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "REVENUS 2024 MAX",
+      "items": [
+        {
+          "label": "Isolé",
+          "value": "74.900 €",
+          "pct": 82
+        },
+        {
+          "label": "Couple",
+          "value": "91.400 €",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "Pas d'autre logement en propriété, et tu dois y habiter 10 ans sans le louer. Demande avant l'acte d'achat.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "ATTENTION",
+      "big": "10 ANS",
+      "sub": "à y habiter, sans le louer"
+    },
+    {
+      "text": "Tu savais que des communes vendaient des logements ? Dis-le en commentaire et abonne-toi !",
+      "bg": "img/wallonie.jpg",
+      "cta": "Tu le savais ?"
+    }
+  ]
+}
