@@ -1,0 +1,68 @@
+{
+  "slug": "revenu-cadastral-indexe-plus-3-6-pourcent-2027-coefficient-2-38-precompte-immobilier",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Sources : SPF Finances (fin.belgium.be) ; L'Echo, 24/12/2026",
+  "scenes": [
+    {
+      "text": "+3,6 % : en 2027, la base de ton précompte immobilier augmente encore, partout en Belgique.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "PROPRIÉTAIRES · 2027",
+      "big": "+3,6 %",
+      "sub": "sur ton revenu cadastral indexé"
+    },
+    {
+      "text": "Ton revenu cadastral se base sur des loyers de 1975, et il est indexé chaque année : de 2,3 en 2026 à 2,38 en 2027.",
+      "bg": "img/gent.jpg",
+      "kicker": "COEFFICIENT D'INDEXATION",
+      "items": [
+        {
+          "label": "2026",
+          "value": "2,30",
+          "pct": 96
+        },
+        {
+          "label": "2027",
+          "value": "2,38",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "Exemple : pour 1.000 € de revenu cadastral, la base passe de 2.300 € à 2.383 €.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "EXEMPLE · RC DE 1.000 €",
+      "items": [
+        {
+          "label": "Base 2026",
+          "value": "2.300 €",
+          "pct": 96
+        },
+        {
+          "label": "Base 2027",
+          "value": "2.383 €",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "Depuis 2022, la hausse cumulée atteint environ 25 %. Et à taux inchangés, ton précompte suit le même chemin.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "DEPUIS 2022",
+      "big": "+25 %",
+      "sub": "d'indexation cumulée"
+    },
+    {
+      "text": "Le taux dépend de ta Région et de ta commune. Ton revenu cadastral, lui, se consulte sur MyMinfin.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "À VÉRIFIER",
+      "big": "MyMinfin",
+      "sub": "rubrique « données immobilières »"
+    },
+    {
+      "text": "Ton précompte a grimpé cette année ? Dis-le en commentaire et abonne-toi !",
+      "bg": "img/bxl_panorama.jpg",
+      "cta": "Combien tu paies ?"
+    }
+  ]
+}
