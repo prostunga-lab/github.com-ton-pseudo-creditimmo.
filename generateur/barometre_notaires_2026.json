@@ -1,0 +1,63 @@
+{
+  "slug": "belgique-prix-moyen-maison-2026-362985-euros-notaires-ventes-moins-7-7-pourcent",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : baromètre des notaires (notaire.be), via Sudinfo et VRT NWS, 30/12/2026",
+  "scenes": [
+    {
+      "text": "362.985 € : le prix moyen d'une maison en Belgique en 2026, selon les notaires. +3,6 % en un an.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "MAISON MOYENNE · 2026",
+      "big": "362.985 €",
+      "sub": "+3,6 % en un an"
+    },
+    {
+      "text": "Bruxelles : 621.431 €. La Flandre dépasse pour la première fois les 400.000 €. La Wallonie : 271.558 €.",
+      "bg": "img/gent.jpg",
+      "kicker": "PRIX MOYEN D'UNE MAISON",
+      "items": [
+        {
+          "label": "Bruxelles",
+          "value": "621.431 €",
+          "pct": 100
+        },
+        {
+          "label": "Flandre",
+          "value": "400.686 €",
+          "pct": 64
+        },
+        {
+          "label": "Wallonie",
+          "value": "271.558 €",
+          "pct": 44
+        }
+      ]
+    },
+    {
+      "text": "Pourtant, les ventes plongent : moins 7,7 % au dernier trimestre, et même moins 8,8 % en Wallonie.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "VENTES · OCT.-DÉC.",
+      "big": "-7,7 %",
+      "sub": "de logements vendus en un an"
+    },
+    {
+      "text": "En cause : des taux plus élevés. En quatre ans, les Belges ont perdu plus de 44.000 € de capacité d'emprunt.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "CAPACITÉ D'EMPRUNT",
+      "big": "-44.000 €",
+      "sub": "en 4 ans"
+    },
+    {
+      "text": "Et sur dix ans, la maison moyenne a pris 53,5 %, sans corriger l'inflation.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "EN 10 ANS",
+      "big": "+53,5 %",
+      "sub": "de 236.475 € à 362.985 €"
+    },
+    {
+      "text": "Tu crois à une baisse des prix en 2027 ? Dis-le en commentaire et abonne-toi !",
+      "bg": "img/bxl_panorama.jpg",
+      "cta": "Baisse en 2027 ?"
+    }
+  ]
+}
