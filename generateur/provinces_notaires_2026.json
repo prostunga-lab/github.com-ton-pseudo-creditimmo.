@@ -1,0 +1,98 @@
+{
+  "slug": "prix-maison-par-province-2026-bruxelles-621431-hainaut-214972-presque-3-fois-plus-notaires",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : baromètre immobilier T4 2026 des notaires (notaire.be), 30/12/2026",
+  "scenes": [
+    {
+      "text": "Pour le prix d'une maison à Bruxelles, tu en achètes presque 3 dans le Hainaut.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "MAISON MOYENNE · 2026",
+      "big": "x2,9",
+      "sub": "Bruxelles face au Hainaut"
+    },
+    {
+      "text": "Selon les notaires, une maison s'est vendue en moyenne 621.431 € à Bruxelles en 2026, contre 214.972 € dans le Hainaut.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "PRIX MOYEN D'UNE MAISON",
+      "items": [
+        {
+          "label": "Bruxelles",
+          "value": "621.431 €",
+          "pct": 100
+        },
+        {
+          "label": "Hainaut",
+          "value": "214.972 €",
+          "pct": 35
+        }
+      ]
+    },
+    {
+      "text": "Le podium des provinces : le Brabant wallon, près de 482.000 €, le Brabant flamand, puis Anvers.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "LES PLUS CHÈRES",
+      "items": [
+        {
+          "label": "Brabant wallon",
+          "value": "481.966 €",
+          "pct": 100
+        },
+        {
+          "label": "Brabant flamand",
+          "value": "458.662 €",
+          "pct": 95
+        },
+        {
+          "label": "Anvers",
+          "value": "437.280 €",
+          "pct": 91
+        }
+      ]
+    },
+    {
+      "text": "En bas du classement : le Hainaut, Liège et Namur. Dans le Hainaut, les prix reculent même de 0,5 %.",
+      "bg": "img/wallonie.jpg",
+      "kicker": "LES MOINS CHÈRES",
+      "items": [
+        {
+          "label": "Hainaut",
+          "value": "214.972 €",
+          "pct": 45
+        },
+        {
+          "label": "Liège",
+          "value": "263.736 €",
+          "pct": 55
+        },
+        {
+          "label": "Namur",
+          "value": "273.516 €",
+          "pct": 57
+        }
+      ]
+    },
+    {
+      "text": "Surprise côté appartements : la Flandre fait jeu égal avec Bruxelles, à environ 301.000 €.",
+      "bg": "img/gent.jpg",
+      "kicker": "APPARTEMENT MOYEN",
+      "items": [
+        {
+          "label": "Bruxelles",
+          "value": "301.643 €",
+          "pct": 100
+        },
+        {
+          "label": "Flandre",
+          "value": "301.220 €",
+          "pct": 99
+        }
+      ]
+    },
+    {
+      "text": "Ta province, elle est dans le top ou dans le flop ? Dis-le en commentaire et abonne-toi !",
+      "bg": "img/bxl_panorama.jpg",
+      "cta": "Ta province ?"
+    }
+  ]
+}
