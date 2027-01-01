@@ -1,0 +1,83 @@
+{
+  "slug": "flandre-mijn-verbouwpremie-2027-plafond-25870-euros-prime-50-pourcent-toiture-5750-euros",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : vlaanderen.be, Mijn VerbouwPremie – eigenaar-bewoner, catégories 2027",
+  "scenes": [
+    {
+      "text": "En Flandre, depuis ce 1er janvier, tu peux gagner 1.120 € de plus et toucher quand même 50 % de prime.",
+      "bg": "img/gent.jpg",
+      "kicker": "FLANDRE · 1ER JANVIER 2027",
+      "big": "+1.120 €",
+      "sub": "de revenus admis pour 50 % de prime"
+    },
+    {
+      "text": "Propriétaire occupant et seul ? La meilleure catégorie va jusqu'à 25.870 € de revenus imposables, contre 24.750 € en 2026.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "CATÉGORIE 4 · PERSONNE SEULE",
+      "items": [
+        {
+          "label": "Limite 2026",
+          "value": "24.750 €",
+          "pct": 96
+        },
+        {
+          "label": "Limite 2027",
+          "value": "25.870 €",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "En couple : 38.790 €, plus 4.620 € par personne à charge.",
+      "bg": "img/gent.jpg",
+      "kicker": "CATÉGORIE 4 · EN COUPLE",
+      "big": "38.790 €",
+      "sub": "+ 4.620 € par personne à charge"
+    },
+    {
+      "text": "La prime va jusqu'à 5.750 € pour ta toiture, 5.250 € pour tes fenêtres, 5.000 € pour tes murs.",
+      "bg": "img/antwerpen.jpg",
+      "kicker": "PRIME MAXIMALE · CATÉGORIE 4",
+      "items": [
+        {
+          "label": "Toiture",
+          "value": "5.750 €",
+          "pct": 100
+        },
+        {
+          "label": "Fenêtres et portes",
+          "value": "5.250 €",
+          "pct": 91
+        },
+        {
+          "label": "Murs extérieurs",
+          "value": "5.000 €",
+          "pct": 87
+        }
+      ]
+    },
+    {
+      "text": "Seul, jusqu'à 45.200 €, c'est 35 %. Au-delà, plus rien pour le toit ou les fenêtres.",
+      "bg": "img/gent.jpg",
+      "kicker": "ET SI TU GAGNES PLUS ?",
+      "items": [
+        {
+          "label": "Catégorie 3 : jusqu'à 45.200 €",
+          "value": "35 %",
+          "pct": 70
+        },
+        {
+          "label": "Au-delà",
+          "value": "0 € (isolation)",
+          "pct": 0
+        }
+      ]
+    },
+    {
+      "text": "Tu es dans quelle catégorie ? Dis-le en commentaire et abonne-toi !",
+      "bg": "img/antwerpen.jpg",
+      "cta": "Ta catégorie ?"
+    }
+  ]
+}
