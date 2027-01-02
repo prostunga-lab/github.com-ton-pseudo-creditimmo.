@@ -1,0 +1,68 @@
+{
+  "slug": "bruxelles-facture-eau-2027-plus-4-7-pourcent-389-euros-vivaqua-brugel",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "rate": "+5%",
+  "source": "Source : Brugel, « BRUGEL approuve les tarifs 2027 de Vivaqua », 17/12/2026",
+  "scenes": [
+    {
+      "text": "À Bruxelles, ta facture d'eau augmente de 4,7 % depuis ce 1er janvier.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "BRUXELLES · EAU 2027",
+      "big": "+4,7 %",
+      "sub": "sur ta facture d'eau"
+    },
+    {
+      "text": "Pour un ménage de deux personnes qui consomme 62 m³ par an, la facture passe de 372 € à 389 €.",
+      "bg": "img/bxl_grandplace.jpg",
+      "kicker": "MÉNAGE DE 2 PERSONNES · 62 M³",
+      "items": [
+        {
+          "label": "Facture 2026",
+          "value": "372 €",
+          "pct": 96
+        },
+        {
+          "label": "Facture 2027",
+          "value": "389 €",
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "text": "Soit 17,45 € de plus par an : environ 73 centimes par personne et par mois.",
+      "bg": "img/ixelles_artnouveau.jpg",
+      "kicker": "LE SURCOÛT",
+      "big": "+17,45 €",
+      "sub": "par an, TVA comprise"
+    },
+    {
+      "text": "Pourquoi ? Surtout le coût de l'assainissement des eaux usées. La partie eau potable, elle, baisse légèrement.",
+      "bg": "img/ixelles_artisans.jpg",
+      "kicker": "D'OÙ VIENT LA HAUSSE",
+      "items": [
+        {
+          "label": "Assainissement",
+          "value": "en hausse",
+          "pct": 90
+        },
+        {
+          "label": "Eau potable",
+          "value": "en légère baisse",
+          "pct": 40
+        }
+      ]
+    },
+    {
+      "text": "Et ce n'est pas fini : le régulateur Brugel prévoit des coûts en hausse d'environ 4,7 % par an jusqu'en 2031.",
+      "bg": "img/bxl_panorama.jpg",
+      "kicker": "ET APRÈS ?",
+      "big": "2031",
+      "sub": "environ +4,7 % de coûts par an"
+    },
+    {
+      "text": "Tu connais ta consommation d'eau ? Dis-la en commentaire et abonne-toi !",
+      "bg": "img/bxl_grandplace.jpg",
+      "cta": "Ta conso ?"
+    }
+  ]
+}
